@@ -1,0 +1,34 @@
+{
+  "training_date": "2026-09-28 00:54:51",
+  "number_of_samples": 6438,
+  "features": [
+    "rainfall_1h",
+    "rainfall_6h",
+    "rainfall_24h",
+    "rainfall_48h",
+    "rainfall_72h",
+    "elevation",
+    "relative_elevation",
+    "elevation_percentile",
+    "slope",
+    "twi",
+    "built_up_pct",
+    "vegetation_pct",
+    "water_pct",
+    "drain_distance_m",
+    "drain_density"
+  ],
+  "cities": [
+    "Aluva",
+    "Bengaluru",
+    "Chennai",
+    "Kottayam",
+    "Mangaluru",
+    "Thanjavur",
+    "Udupi"
+  ],
+  "events": 6438,
+  "validation_method": "Spatial GroupKFold CV + Platt Sigmoid Probability Calibration",
+  "spatial_roc_auc": 86.31,
+  "temporal_roc_auc": 86.31
+}

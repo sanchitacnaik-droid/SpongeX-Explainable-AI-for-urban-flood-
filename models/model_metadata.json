@@ -1,0 +1,44 @@
+{
+  "best_model_name": "Random Forest",
+  "validation_strategy": "Spatial GroupKFold (Unseen City Generalization)",
+  "features": [
+    "elevation",
+    "slope",
+    "twi",
+    "precip_rate",
+    "cum_rain_24h",
+    "isr",
+    "builtup_pct",
+    "vegetation_pct",
+    "drain_proximity_m"
+  ],
+  "results": {
+    "Random Forest": {
+      "accuracy": 55.33,
+      "precision": 57.33,
+      "recall": 76.67,
+      "f1_score": 62.43,
+      "roc_auc": 55.56,
+      "inference_speed_ms": 2.208,
+      "validation_method": "Spatial GroupKFold CV (Grouped by City)"
+    },
+    "XGBoost": {
+      "accuracy": 44.67,
+      "precision": 32.0,
+      "recall": 40.0,
+      "f1_score": 34.43,
+      "roc_auc": 45.56,
+      "inference_speed_ms": 0.526,
+      "validation_method": "Spatial GroupKFold CV (Grouped by City)"
+    },
+    "Logistic Regression": {
+      "accuracy": 57.33,
+      "precision": 55.33,
+      "recall": 70.0,
+      "f1_score": 57.67,
+      "roc_auc": 38.61,
+      "inference_speed_ms": 0.063,
+      "validation_method": "Spatial GroupKFold CV (Grouped by City)"
+    }
+  }
+}

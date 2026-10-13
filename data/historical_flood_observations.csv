@@ -1,0 +1,41 @@
+city,location_name,latitude,longitude,event_date,flood_occurred,data_source
+Bengaluru,Koramangala 4th Block,12.9352,77.6245,2022-09-05,1,KSNDMC Monsoon Inundation Report 2022
+Bengaluru,HSR Layout Sector 6,12.9116,77.6389,2022-09-05,1,KSNDMC Monsoon Inundation Report 2022
+Bengaluru,Rainbow Drive Layout Sarjapur,12.9081,77.6983,2022-09-05,1,KSNDMC Monsoon Inundation Report 2022
+Bengaluru,Manyata Tech Park Nagawara,13.0454,77.6200,2022-09-05,1,KSNDMC Monsoon Inundation Report 2022
+Bengaluru,EcoSpace Bellandur,12.9267,77.6800,2022-09-05,1,KSNDMC Monsoon Inundation Report 2022
+Bengaluru,Jayanagar 4th Block Ridge,12.9294,77.5802,2022-09-05,0,KSNDMC Non-Flooded High Contour Log 2022
+Bengaluru,Malleswaram 18th Cross,13.0031,77.5643,2022-09-05,0,KSNDMC Non-Flooded High Contour Log 2022
+Bengaluru,Sadashivanagar Ridge,13.0067,77.5750,2022-09-05,0,KSNDMC Non-Flooded High Contour Log 2022
+Bengaluru,Basavanagudi Hill Contour,12.9422,77.5728,2022-09-05,0,KSNDMC Non-Flooded High Contour Log 2022
+Bengaluru,Indiranagar 100ft Road,12.9784,77.6408,2022-09-05,1,KSNDMC Monsoon Inundation Report 2022
+Kochi,Ernakulam South Station Area,9.9675,76.2890,2021-10-16,1,Kerala SDMA Flood Alert Bulletin 2021
+Kochi,Kadavanthra Junction,9.9610,76.2990,2021-10-16,1,Kerala SDMA Flood Alert Bulletin 2021
+Kochi,Edappally Toll Underpass,10.0240,76.3080,2021-10-16,1,Kerala SDMA Flood Alert Bulletin 2021
+Kochi,Fort Kochi Beach Coast,9.9630,76.2430,2021-10-16,1,Kerala SDMA Coastal Inundation Bulletin 2021
+Kochi,Kakkanad Infopark Ridge,10.0261,76.3125,2021-10-16,0,Kerala SDMA Non-Flooded Control Log 2021
+Kochi,Kaloor Stadium Elevation,9.9980,76.3000,2021-10-16,0,Kerala SDMA Non-Flooded Control Log 2021
+Chennai,Velachery Lake Outfall,12.9800,80.2200,2023-12-04,1,GCC Cyclone Michaung Flood Cell 2023
+Chennai,T Nagar Bazullah Road,13.0400,80.2300,2023-12-04,1,GCC Cyclone Michaung Flood Cell 2023
+Chennai,Mudichur Low Plain,12.9150,80.0750,2023-12-04,1,GCC Cyclone Michaung Flood Cell 2023
+Chennai,Guindy Industrial Estate Ridge,13.0100,80.2100,2023-12-04,0,GCC Non-Flooded Control Log 2023
+Chennai,Adyar Boat Club High Contour,13.0250,80.2500,2023-12-04,0,GCC Non-Flooded Control Log 2023
+Mumbai,Hindmata Dadar Basin,19.0180,72.8430,2020-08-05,1,MCGM Disaster Management Cell 2020
+Mumbai,Andheri Subway Depression,19.1170,72.8470,2020-08-05,1,MCGM Disaster Management Cell 2020
+Mumbai,Milan Subway Santacruz,19.0830,72.8400,2020-08-05,1,MCGM Disaster Management Cell 2020
+Mumbai,Malabar Hill Ridge,18.9550,72.8050,2020-08-05,0,MCGM Non-Flooded Control Log 2020
+Mumbai,Parel High Contour,19.0000,72.8350,2020-08-05,0,MCGM Non-Flooded Control Log 2020
+Hyderabad,Begumpet Nala Basin,17.4440,78.4680,2020-10-14,1,GHMC Disaster Cell Report 2020
+Hyderabad,Nizamabad Lake Outfall,17.3850,78.4867,2020-10-14,0,GHMC Non-Flooded Control Log 2020
+Madikeri,Bhagamandala Flood Plain,12.3800,75.5300,2019-08-10,1,KSNDMC Kodagu Flood Report 2019
+Madikeri,Madikeri Town Hill Ridge,12.4244,75.7382,2019-08-10,0,KSNDMC Non-Flooded High Ridge 2019
+Mangaluru,Kottara Chowki Underpass,12.8950,74.8380,2022-07-07,1,KSNDMC Dakshina Kannada Log 2022
+Mangaluru,Kadri Hill Contour,12.8750,74.8550,2022-07-07,0,KSNDMC Non-Flooded High Contour 2022
+Aluva,Periyar Bank Lowland,10.1080,76.3520,2018-08-16,1,Kerala SDMA Great Flood Report 2018
+Aluva,Aluva Palace Hill Contour,10.1140,76.3560,2018-08-16,0,Kerala SDMA Non-Flooded Control Log 2018
+Kottayam,Meenachil River Basin,9.5910,76.5220,2021-10-16,1,Kerala SDMA Kottayam Flood Log 2021
+Kottayam,Kottayam Civil Station Ridge,9.5960,76.5260,2021-10-16,0,Kerala SDMA Non-Flooded Control Log 2021
+Thrissur,Swaraj Round Basin,10.5270,76.2140,2018-08-16,1,Kerala SDMA Thrissur Report 2018
+Thrissur,Vilangan Hills Ridge,10.5500,76.1780,2018-08-16,0,Kerala SDMA Non-Flooded Control Log 2018
+Kozhikode,Mavoor Road Depression,11.2580,75.7890,2020-08-08,1,Kerala SDMA Kozhikode Flood Log 2020
+Kozhikode,Medical College Hill Ridge,11.2650,75.8350,2020-08-08,0,Kerala SDMA Non-Flooded Control Log 2020
