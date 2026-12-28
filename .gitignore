@@ -2,6 +2,7 @@
 __pycache__/
 *.pyc
 data/cartodem_bengaluru.tif
+data/raw/*.zip
 .venv/
 .venv*/
 __pycache__/
