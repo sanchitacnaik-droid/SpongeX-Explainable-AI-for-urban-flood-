@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "categories": [
+    "Drainage Improvement",
+    "Rainwater Harvesting",
+    "Retention Pond Development",
+    "Green Infrastructure",
+    "Natural Drainage Preservation",
+    "Flood Mitigation Measures",
+    "Further Hydrological Assessment"
+  ],
+  "allow_multiple_per_event": false,
+  "expert_validated": false,
+  "validated_by": "",
+  "validated_at": "",
+  "validation_evidence": ""
+}

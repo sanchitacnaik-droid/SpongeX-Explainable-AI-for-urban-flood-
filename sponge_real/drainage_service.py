@@ -177,6 +177,7 @@ def get_stormwater_drainage_info(lat, lon, site_elevation=None, buffer_radius_m=
                 return res_dict
 
     # 3. Live Overpass OSM API Query if local file does not intersect bounding box
+    overpass_completed = False
     try:
         deg_buf = (buffer_radius_m / 111320.0)
         s, w, n, e = lat_rounded - deg_buf, lon_rounded - deg_buf, lat_rounded + deg_buf, lon_rounded + deg_buf
@@ -196,6 +197,9 @@ def get_stormwater_drainage_info(lat, lon, site_elevation=None, buffer_radius_m=
         with urllib.request.urlopen(req, timeout=6) as response:
             data = json.loads(response.read().decode())
             elements = data.get("elements", [])
+            if not isinstance(elements, list):
+                raise ValueError("Overpass returned an invalid elements payload")
+            overpass_completed = True
             
             if elements:
                 min_dist_m = float("inf")
@@ -237,7 +241,18 @@ def get_stormwater_drainage_info(lat, lon, site_elevation=None, buffer_radius_m=
     except Exception:
         pass
 
-    # STRICT NO SYNTHETIC FALLBACK: If no mapped waterways exist in buffer, set has_mapped_drain = False
+    if not overpass_completed:
+        return {
+            "latitude": lat_rounded,
+            "longitude": lon_rounded,
+            "has_mapped_drain": None,
+            "nearest_drain_m": None,
+            "drain_density": None,
+            "drain_type": "Drainage measurement unavailable",
+            "source": "OpenStreetMap Overpass API unavailable; no verified drainage measurement"
+        }
+
+    # A successful empty response means no mapped waterways were returned in this buffer.
     res_none = {
         "latitude": lat_rounded,
         "longitude": lon_rounded,
@@ -245,7 +260,7 @@ def get_stormwater_drainage_info(lat, lon, site_elevation=None, buffer_radius_m=
         "nearest_drain_m": None,
         "drain_density": 0.0,
         "drain_type": "No Mapped Drain Channel",
-        "source": "OpenStreetMap Overpass API (No Mapped Drain in Buffer)"
+        "source": "OpenStreetMap Overpass API (no mapped waterway returned in buffer)"
     }
     return res_none
 

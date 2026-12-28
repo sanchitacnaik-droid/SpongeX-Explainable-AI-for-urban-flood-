@@ -1,10 +1,20 @@
 import os
 import json
+import sys
+from pathlib import Path
 import joblib
 import pandas as pd
 import numpy as np
 import shap
 from datetime import datetime
+
+PROJECT_ROOT = Path(__file__).resolve().parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+
+def project_path(*parts):
+    return str(PROJECT_ROOT.joinpath(*parts))
 
 from sklearn.model_selection import GroupKFold
 from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, roc_auc_score
@@ -22,8 +32,8 @@ def train():
     - Platt Sigmoid Probability Calibration (Logistic Regression on base model probabilities).
     - Export trained model, SHAP TreeExplainer, and metadata.
     """
-    os.makedirs("models", exist_ok=True)
-    master_path = os.path.join("data", "master_training_dataset.csv")
+    os.makedirs(project_path("models"), exist_ok=True)
+    master_path = project_path("data", "master_training_dataset.csv")
 
     if not os.path.exists(master_path):
         from build_real_dataset import generate_dataset
@@ -130,18 +140,18 @@ def train():
         "training_metadata": training_metadata
     }
 
-    joblib.dump(model_package, os.path.join("models", "xgboost_risk_model.joblib"))
+    joblib.dump(model_package, project_path("models", "xgboost_risk_model.joblib"))
 
     # Fit genuine SHAP TreeExplainer on base XGBoost estimator
     try:
         explainer = shap.TreeExplainer(xgb_base)
-        joblib.dump(explainer, os.path.join("models", "explainer.joblib"))
+        joblib.dump(explainer, project_path("models", "explainer.joblib"))
         print("Genuine SHAP TreeExplainer fitted and saved successfully.")
     except Exception as e:
         print(f"SHAP Explainer note: {e}")
         explainer = None
 
-    with open(os.path.join("models", "model_metadata.json"), "w") as f:
+    with open(project_path("models", "model_metadata.json"), "w") as f:
         json.dump(training_metadata, f, indent=2)
 
     print("Monotonic XGBoost model package and metadata saved successfully to models/xgboost_risk_model.joblib!")

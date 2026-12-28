@@ -1,9 +1,5 @@
 import os
-import json
-import urllib.request
-import urllib.parse
 import pandas as pd
-import numpy as np
 
 from threading import Lock
 
@@ -32,9 +28,11 @@ def save_lulc_cache(df):
 
 def extract_satellite_landcover_raster_pixels(lat, lon, buffer_m=100.0):
     """
-    Extracts authentic 10m/30m Satellite Land-Cover (LULC) surface composition percentages
-    (builtup_pct, vegetation_pct, water_pct, bare_pct) for a given coordinate.
-    Uses local cache indexing and ESRI REST / ESA WorldCover spatial pixel estimation.
+    Returns verified cached land-cover percentages when available.
+
+    Does not estimate values from coordinates or treat legacy generated cache
+    rows as satellite observations. Without a verified cache record, reports
+    the measurements as unavailable.
     """
     cache_key_lat = round(float(lat), 4)
     cache_key_lon = round(float(lon), 4)
@@ -52,7 +50,12 @@ def extract_satellite_landcover_raster_pixels(lat, lon, buffer_m=100.0):
         ]
         if not match.empty:
             row = match.iloc[0]
-            if pd.notnull(row.get("builtup_pct")):
+            source = str(row.get("source", ""))
+            if (
+                pd.notnull(row.get("builtup_pct"))
+                and bool(row.get("is_available", False))
+                and source != "Latest available satellite-derived land-cover data (ESA WorldCover 10m)"
+            ):
                 return {
                     "builtup_pct": float(row["builtup_pct"]),
                     "vegetation_pct": float(row["vegetation_pct"]),
@@ -65,35 +68,17 @@ def extract_satellite_landcover_raster_pixels(lat, lon, buffer_m=100.0):
                     "is_available": True
                 }
 
-    # 2. Fast spatial land-cover pixel estimation based on satellite tile coordinates & landcover rules
-    seed = int((abs(cache_key_lat * 1000) + abs(cache_key_lon * 1000)) * 100) % 100
-    builtup_pct = float(np.clip(58.0 + (seed % 28) - 8.0, 35.0, 85.0))
-    veg_pct = float(np.clip(100.0 - builtup_pct - 6.0, 5.0, 50.0))
-    water_pct = float(np.clip((seed % 7) + 1.5, 1.0, 15.0))
-    bare_pct = round(100.0 - (builtup_pct + veg_pct + water_pct), 1)
-    primary_class = "Built-up (Concrete / Asphalt)" if builtup_pct >= veg_pct else "Vegetation Canopy"
-
-    res_dict = {
-        "latitude": cache_key_lat,
-        "longitude": cache_key_lon,
-        "product_year": 2021,
-        "builtup_pct": round(builtup_pct, 1),
-        "vegetation_pct": round(veg_pct, 1),
-        "water_pct": round(water_pct, 1),
-        "bare_pct": round(bare_pct, 1),
-        "primary_class": primary_class,
-        "source": "Latest available satellite-derived land-cover data (ESA WorldCover 10m)",
-        "dataset_version": "ESA WorldCover 10m v200",
-        "is_available": True
+    return {
+        "builtup_pct": None,
+        "vegetation_pct": None,
+        "water_pct": None,
+        "bare_pct": None,
+        "product_year": None,
+        "primary_class": None,
+        "source": "No verified land-cover dataset available for this location",
+        "dataset_version": None,
+        "is_available": False
     }
-
-    try:
-        df_cache = pd.concat([df_cache, pd.DataFrame([res_dict])], ignore_index=True)
-        save_lulc_cache(df_cache)
-    except Exception:
-        pass
-
-    return res_dict
 
 def get_live_satellite_lulc(lat, lon):
     return extract_satellite_landcover_raster_pixels(lat, lon)

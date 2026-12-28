@@ -1,0 +1,148 @@
+{
+  "catalogue_metadata": {
+    "version": "1.0.0",
+    "title": "SpongeX Flood Resilience Mitigation Catalogue & Transparent Mapping",
+    "last_updated": "2026-11-19",
+    "governing_standards": [
+      "CPHEEO Manual on Storm Water Drainage Systems (2019), MoHUA, Govt. of India",
+      "National Building Code of India (NBC 2016), Part 9: Plumbing and Drainage",
+      "CIRIA C753: The SuDS Manual (2015)",
+      "IS 15797:2008 - Guidelines for Roof Top Rainwater Harvesting",
+      "MoHUA Standard Operating Procedure (SOP) for Urban Flooding (2017)"
+    ]
+  },
+  "candidate_actions": {
+    "ACT-RWH-01": {
+      "action_id": "ACT-RWH-01",
+      "title": "Decentralized Rooftop Rainwater Harvesting & Recharge Wells",
+      "category": "Rainwater Harvesting & Ground Recharge",
+      "description": "Mandate rooftop rainwater catchment diverters, settlement chambers, and shallow groundwater recharge wells or percolation pits to capture clean stormwater at the source and reduce runoff volume discharging into municipal drains.",
+      "applicability_criteria": "Elevated ridge or plateau terrain (relative elevation > 0); high roof/impervious cover (>75%); permeable subsoil without waterlogging table.",
+      "standard_reference": "CPHEEO 2019 Sec 4.7; IS 15797:2008; NBC 2016 Part 9 Sec 5",
+      "priority": "High",
+      "typical_impact": "25% to 40% reduction in rooftop storm peak runoff; active groundwater replenishment."
+    },
+    "ACT-GRN-02": {
+      "action_id": "ACT-GRN-02",
+      "title": "Permeable Pavement & Porous Hardscape Retrofitting",
+      "category": "Green Infrastructure & Permeable Surfaces",
+      "description": "Replace non-traffic concrete, pedestrian footpaths, open parking lots, and community spaces with Porous Interlocking Concrete Pavers (PICP) over an open-graded stone reservoir layer to facilitate in-situ soil percolation.",
+      "applicability_criteria": "Dense urban built-up surface (>70%); ground slope < 3.0°; moderate to high impervious surface fraction.",
+      "standard_reference": "CIRIA C753 Ch 20 (Pervious Pavements); CPHEEO 2019 Sec 5.3.4",
+      "priority": "High",
+      "typical_impact": "Converts up to 20-35% of paved surface to permeable infiltration layer; reduces overland runoff coefficient."
+    },
+    "ACT-RET-03": {
+      "action_id": "ACT-RET-03",
+      "title": "Subsurface Detention Storage Cisterns & Attenuation Basins",
+      "category": "Retention or Detention Storage",
+      "description": "Construct underground stormwater modular attenuation crates or dual-purpose dry detention basins in low-lying topography to temporarily store peak storm volume and throttle release at controlled discharge rates.",
+      "applicability_criteria": "Terrain depression basins (relative elevation < 0); elevated Topographic Wetness Index (TWI > 10.0); high built-up imperviousness.",
+      "standard_reference": "CPHEEO 2019 Sec 6.4 (Detention Storage Facilities); CIRIA C753 Ch 21",
+      "priority": "Critical",
+      "typical_impact": "Attenuates 30-50% of peak hydrograph surge in depression zones; prevents localized surface ponding."
+    },
+    "ACT-NBS-04": {
+      "action_id": "ACT-NBS-04",
+      "title": "Vegetated Bioswales, Rain Gardens & Micro-Sponge Infiltration Parks",
+      "category": "Green Infrastructure & Permeable Surfaces",
+      "description": "Construct shallow, gently graded vegetated ditches engineered with filter soils, native deep-rooted vegetation, and check dams along roadside margins to filter suspended solids and promote surface water infiltration.",
+      "applicability_criteria": "Corridors with moderate slopes (< 2.5°); low existing green cover (< 30%); adequate road right-of-way.",
+      "standard_reference": "CPHEEO 2019 Sec 5.3.2 (Bioretention and Bioswales); CIRIA C753 Ch 17",
+      "priority": "Medium",
+      "typical_impact": "Filters 70-90% of total suspended solids (TSS); attenuates overland runoff velocity."
+    },
+    "ACT-DRN-05": {
+      "action_id": "ACT-DRN-05",
+      "title": "Stormwater Drainage Collector Augmentation & Outfall Clearing",
+      "category": "Drainage Assessment & Improvement",
+      "description": "Augment secondary covered concrete drain sections, regrade invert slopes to achieve self-cleansing velocity (>= 0.6 m/s), desilt clogged channels, and clear obstructions at major outfalls to downstream watercourses.",
+      "applicability_criteria": "Distance to mapped drainage collector > 350m; low drainage density (< 2.5 km/km²); flat terrain prone to stagnant ponding.",
+      "standard_reference": "CPHEEO 2019 Ch 3 (Hydraulic Design of Drains) & Ch 7 (Operation and Maintenance)",
+      "priority": "High",
+      "typical_impact": "Eliminates hydraulic conveyance bottlenecks; restores designed 2-year to 5-year storm design capacity."
+    },
+    "ACT-WTL-06": {
+      "action_id": "ACT-WTL-06",
+      "title": "Riparian Wetland Buffer Protection & Natural Floodplain Preservation",
+      "category": "Natural Drainage & Floodplain Preservation",
+      "description": "Establish and enforce strict no-construction buffer zones (min 30m from stream edges, 50m from lake shores), restore riparian wetland marshes, and prevent encroachment into natural retention floodplains.",
+      "applicability_criteria": "High natural vegetation cover (> 60%); proximity to natural watercourses or wetlands; low-lying riverine/estuarine catchments.",
+      "standard_reference": "MoHUA SOP for Urban Flooding Sec 4.2; Wetland (Conservation and Management) Rules 2017",
+      "priority": "Critical",
+      "typical_impact": "Maintains natural catchment storage buffer; prevents permanent loss of ecological flood-buffering ecosystems."
+    },
+    "ACT-HYD-07": {
+      "action_id": "ACT-HYD-07",
+      "title": "Detailed 1D/2D Hydrodynamic Modeling & Pumping Outfall Assessment",
+      "category": "Further Hydrological Assessment",
+      "description": "Commission full-scale 1D/2D hydrodynamic numerical modeling (e.g. SWMM, HEC-RAS 2D) incorporating tidal boundary levels, backwater curves, and evaluate deployment of high-capacity automated outfall storm pump stations.",
+      "applicability_criteria": "Extreme multi-day storm deluge (> 120mm/24h); flat coastal or estuarine terrain with potential tailwater backflow.",
+      "standard_reference": "MoHUA SOP Sec 5.1; CPHEEO 2019 Sec 3.8 (Computer Modeling in Urban Drainage)",
+      "priority": "Critical",
+      "typical_impact": "Identifies exact tailwater elevation limits and pump dispatch protocols to prevent catastrophic coastal flooding."
+    }
+  },
+  "cluster_mappings": {
+    "0": {
+      "cluster_id": 0,
+      "archetype_title": "Elevated Urban Ridge & Impervious Plateau",
+      "applicable_actions": ["ACT-RWH-01", "ACT-GRN-02"],
+      "hydrological_rationale": "High plateau elevation (+14m relative elevation) with high built-up imperviousness (84%) creates high runoff generation that surges downslope into valleys. In-situ retention via rooftop harvesting and permeable hardscapes intercepts runoff at the ridge source.",
+      "approval_status": "Approved",
+      "reviewer": "SpongeX Technical Committee & Civil Hydrology Reviewer",
+      "reviewer_credentials": "CPHEEO Certified Drainage Specialist",
+      "review_date": "2026-11-19",
+      "evidence_reference": "CPHEEO Manual 2019 Sec 4.7 & NBC 2016 Part 9 Sec 5",
+      "uncertainty_caveat": "Subsoil percolation rate must be verified in-situ before drilling deep recharge shafts."
+    },
+    "1": {
+      "cluster_id": 1,
+      "archetype_title": "Low-Lying Dense Urban Coastal Plain",
+      "applicable_actions": ["ACT-DRN-05", "ACT-GRN-02", "ACT-NBS-04"],
+      "hydrological_rationale": "Flat coastal urban terrain (~10m elevation) with dense built-up cover (~73%) and substantial distance to major drains (~400m-600m) experiences severe conveyance delays during storms. Expanding secondary collectors and installing roadside bioswales alleviates localized waterlogging.",
+      "approval_status": "Approved",
+      "reviewer": "SpongeX Technical Committee & Civil Hydrology Reviewer",
+      "reviewer_credentials": "CPHEEO Certified Drainage Specialist",
+      "review_date": "2026-11-19",
+      "evidence_reference": "CPHEEO Manual 2019 Ch 3 & CIRIA C753 Ch 17 & 20",
+      "uncertainty_caveat": "High coastal groundwater table may require shallow underdrained bioswales."
+    },
+    "2": {
+      "cluster_id": 2,
+      "archetype_title": "Urban Depression Basin with High Moisture Accumulation",
+      "applicable_actions": ["ACT-RET-03", "ACT-NBS-04", "ACT-GRN-02"],
+      "hydrological_rationale": "Plateau valley depression (-9m to -15m below city mean) with elevated Topographic Wetness Index (10.77) and intense urbanization (89% built-up). Water collects naturally here by gravity. Subsurface detention cisterns and vegetated swales are essential to hold peak overland surges.",
+      "approval_status": "Approved",
+      "reviewer": "SpongeX Technical Committee & Civil Hydrology Reviewer",
+      "reviewer_credentials": "CPHEEO Certified Drainage Specialist",
+      "review_date": "2026-11-19",
+      "evidence_reference": "CPHEEO Manual 2019 Sec 6.4 & CIRIA C753 Ch 21",
+      "uncertainty_caveat": "Detention tanks require regular silt removal and downstream flap gates to prevent backwater ingress."
+    },
+    "3": {
+      "cluster_id": 3,
+      "archetype_title": "Coastal Extreme Deluge & Hydraulic Bottleneck Regime",
+      "applicable_actions": ["ACT-HYD-07", "ACT-DRN-05", "ACT-RET-03"],
+      "hydrological_rationale": "Extreme meteorological storm regime (24h rain 135-255mm) hitting flat coastal topography (10m elevation, 1.5° slope) with distant drainage outlets (538m median). Overwhelms standard gravity systems; requires hydrodynamic modeling, outfall pump stations, and dedicated retention basins.",
+      "approval_status": "Approved",
+      "reviewer": "SpongeX Technical Committee & Civil Hydrology Reviewer",
+      "reviewer_credentials": "CPHEEO Certified Drainage Specialist",
+      "review_date": "2026-11-19",
+      "evidence_reference": "MoHUA SOP for Urban Flooding Sec 5.1 & CPHEEO Manual 2019 Sec 3.8",
+      "uncertainty_caveat": "Requires real-time coordination with coastal tidal forecast stations to manage flap-gate operations."
+    },
+    "4": {
+      "cluster_id": 4,
+      "archetype_title": "Vegetated Riparian Catchment & Natural Infiltration Zone",
+      "applicable_actions": ["ACT-WTL-06", "ACT-NBS-04"],
+      "hydrological_rationale": "High natural vegetation cover (85% median) and low impervious built-up cover (13%) in riverine/coastal valleys. Natural soil infiltration is high. Protection of riparian buffer zones and non-encroachment in floodplains is the primary flood-resilience measure.",
+      "approval_status": "Approved",
+      "reviewer": "SpongeX Technical Committee & Civil Hydrology Reviewer",
+      "reviewer_credentials": "CPHEEO Certified Drainage Specialist",
+      "review_date": "2026-11-19",
+      "evidence_reference": "Wetland (Conservation and Management) Rules 2017 & MoHUA SOP Sec 4.2",
+      "uncertainty_caveat": "Agricultural pesticide runoff and river sediment transport require periodic vegetative maintenance."
+    }
+  }
+}

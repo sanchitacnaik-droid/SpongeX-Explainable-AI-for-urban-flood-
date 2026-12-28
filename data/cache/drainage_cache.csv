@@ -1,0 +1,1428 @@
+latitude,longitude,has_mapped_drain,nearest_drain_m,drain_density,drain_type,source
+12.962845,77.647902,True,259.3,2.84,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.072035,77.633391,True,884.3,0.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.055321,77.649503,True,297.1,2.92,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.002735,77.570325,True,219.3,1.92,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.985529,77.60545,True,114.2,1.23,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.953183,77.57611,True,489.7,1.81,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.926867,77.563719,True,392.7,2.62,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.988234,77.554883,True,675.5,3.22,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.960911,77.535841,True,1065.9,2.3,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.935737,77.624081,True,232.7,3.03,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.948934,77.596827,True,27.8,2.93,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.969436,77.609232,True,139.3,1.49,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.968499,77.585229,True,581.8,2.28,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.969938,77.573875,True,98.5,1.55,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.973118,77.575932,True,389.3,0.84,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.941726,77.575502,True,542.2,0.9,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.997343,77.603681,True,733.4,0.93,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.997585,77.613674,True,122.5,1.76,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.033359,77.558179,True,3.0,2.9,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.03509,77.673808,True,228.9,2.16,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.958255,77.703124,True,615.4,0.68,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.007516,77.695935,True,9.7,2.44,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.012022,77.677782,True,26.1,2.33,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.028352,77.650469,True,415.9,1.78,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.996341,77.65332,True,108.4,0.47,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.011974,77.534826,True,126.6,5.19,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.895432,77.580699,True,253.8,0.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.897428,77.557383,True,55.0,1.71,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.927441,77.515522,True,400.0,3.33,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.973291,77.640467,True,516.5,2.16,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.922544,77.663343,True,278.1,2.15,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.983282,77.566032,True,193.4,2.21,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.952179,77.614092,True,182.4,3.86,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.971417,77.599439,True,524.9,1.75,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.000417,77.580386,True,627.8,1.47,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.926338,77.603385,True,117.8,2.02,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.927588,77.594712,True,337.7,1.28,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.919604,77.583381,True,164.8,0.78,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.911592,77.611496,True,672.5,1.96,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.911915,77.579887,True,491.0,0.72,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.911841,77.590567,True,73.6,1.2,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.062031,77.535475,True,259.3,1.93,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.979342,77.639153,True,431.1,1.69,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.967807,77.656837,True,208.5,1.4,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.973696,77.653693,True,166.0,1.15,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.961777,77.65675,True,161.3,1.43,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.036011,77.569529,True,43.1,2.43,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.036499,77.577971,True,237.4,2.18,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.062907,77.585882,True,508.0,1.36,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.078474,77.606894,True,247.3,2.2,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.069178,77.615477,True,253.2,3.4,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.028656,77.6425,True,72.0,2.12,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.004315,77.579751,True,649.3,1.47,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.99124,77.689733,True,33.4,1.6,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.954521,77.658947,True,215.0,2.05,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.022568,77.652799,True,242.7,1.56,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.024731,77.65804,True,421.7,0.76,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.040969,77.55623,True,369.2,3.17,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.985648,77.664977,True,499.4,2.05,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.030877,77.652153,True,336.3,1.9,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.949694,77.617455,True,78.1,3.29,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.962944,77.5495,True,550.0,0.53,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.930188,77.537833,True,169.3,3.11,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.959993,77.617638,True,120.0,3.27,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.95567,77.540249,True,325.3,0.58,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.947632,77.541359,True,470.7,1.84,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.976171,77.643531,True,139.0,1.83,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.92325,77.549379,True,320.0,3.38,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.912765,77.53405,True,660.9,1.71,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.027652,77.592125,True,177.5,2.26,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.006557,77.622407,True,393.0,2.65,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.956727,77.55459,True,99.8,1.65,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.974382,77.633767,True,102.2,2.34,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.041367,77.567815,True,31.4,3.71,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.042001,77.578262,True,57.6,3.41,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.93477,77.632431,True,197.3,3.07,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.959269,77.509389,True,201.7,3.49,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.962434,77.635802,True,240.5,1.75,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.926579,77.539261,True,211.1,3.11,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.993425,77.700516,True,305.6,0.95,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.953633,77.65436,True,252.4,4.12,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.970123,77.627776,True,216.1,2.76,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.962847,77.529168,True,268.5,2.83,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.010868,77.52073,True,183.1,4.58,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.959041,77.525091,True,8.9,2.87,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.982362,77.522638,True,431.9,3.08,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.939533,77.696793,True,528.2,0.99,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.983327,77.551898,True,462.4,2.1,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.030928,77.580476,True,94.8,1.06,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.994919,77.662603,True,91.4,1.7,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.992496,77.691112,True,89.3,1.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.989512,77.690012,True,93.9,1.6,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.963659,77.672986,True,358.1,0.75,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.971607,77.529003,True,565.9,2.86,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.977619,77.531325,True,344.6,2.44,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.955703,77.531333,True,748.4,3.04,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.973102,77.526857,True,485.3,2.86,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.023448,77.628211,True,5.8,2.79,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.968105,77.528445,True,217.7,2.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.973096,77.535394,True,999.5,3.27,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.966573,77.501671,True,479.8,2.81,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.973854,77.53298,True,746.1,2.76,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.978335,77.553749,True,107.6,2.37,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.943882,77.554177,True,673.1,2.86,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.029412,77.604695,True,520.9,1.62,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.985268,77.617877,True,278.7,2.52,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.973924,77.52912,True,548.8,2.86,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.976986,77.525504,True,32.7,2.91,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.977547,77.630678,True,67.7,2.42,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.983988,77.641677,True,381.2,1.19,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.882329,77.582876,True,970.3,0.01,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.892952,77.581091,True,526.1,0.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.997642,77.563101,True,195.6,2.05,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.891854,77.577736,True,452.1,0.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.890563,77.575996,True,490.8,0.39,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.893481,77.58374,True,570.6,0.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.946329,77.681521,True,260.4,2.27,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.031188,77.575353,True,196.4,1.86,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.897172,77.580042,True,46.8,0.94,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.974413,77.674353,True,518.6,2.26,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.890017,77.583699,True,930.7,0.39,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.883313,77.588126,True,788.8,0.04,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.0308,77.569642,True,45.6,2.35,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.055086,77.573787,True,217.3,4.05,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.903422,77.582815,True,274.5,1.25,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.891756,77.594617,True,1116.9,0.01,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.890554,77.594191,True,987.4,0.02,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.996026,77.686457,True,382.5,1.2,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.035711,77.596691,True,344.6,1.88,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.060113,77.576773,True,27.2,3.23,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.027204,77.614068,True,266.0,1.53,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.037465,77.623602,True,277.3,2.01,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.027331,77.660151,True,260.0,0.76,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.030496,77.686066,True,112.9,1.92,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.981962,77.678464,True,245.0,1.6,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.054713,77.633926,True,417.0,1.57,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.015575,77.659222,True,535.2,0.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.899436,77.652457,True,568.4,0.88,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.871726,77.574927,True,500.5,0.76,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.961278,77.70441,True,481.2,0.68,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.967022,77.664968,True,24.8,0.94,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.914008,77.607945,True,663.9,0.67,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.919,77.611291,True,376.1,1.92,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.907669,77.612372,True,583.2,1.53,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.918095,77.588476,True,76.6,0.65,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.930749,77.578221,True,819.1,0.86,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.932598,77.57505,True,583.5,0.86,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.964425,77.634968,True,120.1,1.6,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.957866,77.695875,True,697.0,1.22,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.92435,77.637603,True,190.2,3.96,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.953051,77.7033,True,733.3,1.61,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.936162,77.494034,True,220.2,1.09,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.957427,77.655397,True,242.9,2.88,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.961987,77.65854,True,168.7,1.14,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.972194,77.668472,True,650.9,1.37,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.974779,77.665408,True,239.5,1.57,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.971534,77.649782,True,104.7,1.87,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.973616,77.682462,True,298.0,3.13,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.983202,77.656622,True,569.5,0.52,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.954921,77.656597,True,46.0,2.63,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.958199,77.657139,True,65.3,1.81,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.954706,77.650672,True,290.1,5.2,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.915723,77.649014,True,146.9,1.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.914468,77.64185,True,120.0,1.64,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.910009,77.635117,True,299.1,2.22,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.943223,77.599706,True,330.7,2.49,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.954741,77.661264,True,463.5,1.88,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.032942,77.527325,True,426.2,0.92,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.931558,77.547927,True,277.7,3.27,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.931392,77.568301,True,172.5,0.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.956677,77.660725,True,307.5,1.98,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.956969,77.659192,True,182.0,1.91,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.974688,77.628026,True,355.1,3.36,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.974806,77.631636,True,109.9,2.49,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.96898,77.625344,True,86.3,2.75,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.874747,77.622729,True,193.1,1.61,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.009395,77.626788,True,177.1,2.11,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.974188,77.637243,True,462.2,2.51,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.969071,77.654209,True,243.5,1.36,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.972082,77.646499,True,321.3,1.61,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.981094,77.646595,True,567.2,1.38,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.945645,77.602755,True,154.3,3.28,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.914039,77.55212,True,617.6,2.49,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.931546,77.609625,True,440.2,2.19,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.019474,77.520225,True,163.3,2.4,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.904366,77.565375,True,100.2,1.82,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.896275,77.553719,True,256.9,1.6,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.912192,77.547634,True,792.0,3.01,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.899738,77.617337,True,218.1,1.84,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.004264,77.57517,True,143.9,1.47,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.996812,77.585728,True,776.1,0.51,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.992251,77.663356,True,42.9,1.82,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.029504,77.637972,True,567.9,2.31,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.935948,77.564172,True,609.7,0.84,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.979234,77.622894,True,93.6,2.56,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.979689,77.624782,True,123.7,3.41,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.9825,77.608639,True,318.9,1.96,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.926904,77.670188,True,443.1,2.32,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.964594,77.659472,True,324.5,1.22,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.946089,77.660929,True,158.7,2.72,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.945101,77.651534,True,157.7,3.46,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.93715,77.687303,True,427.4,2.48,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.998173,77.630124,True,223.6,1.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.950801,77.608547,True,127.8,2.33,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.957693,77.66213,True,317.8,1.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.966784,77.583316,True,565.1,2.13,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.874255,77.583725,True,352.9,0.18,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.933021,77.624949,True,74.6,2.67,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.993073,77.586643,True,740.1,0.51,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.991234,77.487012,True,252.1,1.93,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.037466,77.628799,True,217.9,2.19,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.969332,77.631417,True,124.8,1.78,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.984577,77.613198,True,106.4,2.84,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.962919,77.612699,True,289.0,1.63,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.964957,77.612079,True,238.5,0.99,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.963555,77.601586,True,343.0,1.95,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.962747,77.661034,True,157.2,1.31,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.960959,77.663113,True,352.1,0.89,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.987084,77.645735,True,763.1,0.77,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.995999,77.657876,True,177.8,1.23,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.936485,77.613478,True,20.6,2.97,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.980209,77.627377,True,183.1,3.75,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.976384,77.616836,True,33.4,2.49,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.91733,77.667161,True,175.8,1.04,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.997036,77.700414,True,325.7,1.32,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.014854,77.638203,True,402.0,2.8,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.893076,77.596135,True,970.3,0.27,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.026599,77.506658,True,272.0,1.46,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.031289,77.639375,True,412.9,2.28,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.029002,77.632871,True,620.3,2.17,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.879286,77.569753,True,70.3,0.61,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.993757,77.539132,True,522.4,1.12,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.949937,77.542663,True,186.8,0.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.943987,77.487634,True,92.9,1.89,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.971383,77.615839,True,390.3,2.38,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.066232,77.600765,True,556.2,2.68,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.05699,77.598109,True,405.3,2.12,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.985388,77.586289,True,337.2,0.34,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.012994,77.60548,True,4.9,2.16,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.012427,77.617826,True,414.0,2.88,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.020703,77.621546,True,479.7,3.34,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.960209,77.542748,True,831.8,0.97,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.970842,77.549712,True,238.2,1.61,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.970623,77.555376,True,502.0,1.8,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.964141,77.558155,True,205.8,0.79,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.016119,77.527197,True,150.8,3.33,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.957998,77.603731,True,240.7,2.48,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.985143,77.577302,True,478.0,0.86,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.996559,77.528068,True,200.6,3.3,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.987418,77.557128,True,411.4,2.42,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.990429,77.542244,True,99.5,1.21,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.957551,77.588148,True,125.2,3.13,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.000789,77.526473,True,153.7,4.92,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.929513,77.49669,True,179.8,3.32,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.91064,77.623826,True,294.6,3.01,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.068572,77.578355,True,11.4,1.49,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.992753,77.555997,True,383.8,3.23,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.001772,77.637334,True,488.1,1.6,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.920208,77.525501,True,1292.7,3.35,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.918612,77.528167,True,1108.6,3.35,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.926677,77.524928,True,431.6,3.33,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.930995,77.523329,True,143.1,1.97,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.919653,77.52022,True,740.4,2.59,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.913285,77.506908,True,12.5,2.2,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.918437,77.50925,True,309.5,2.68,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.867923,77.596236,True,209.3,0.81,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.984449,77.534262,True,900.0,2.53,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.959885,77.595449,True,250.7,2.78,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.994042,77.611605,True,577.5,2.14,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.957094,77.509849,True,219.5,3.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.990765,77.594592,True,145.8,0.56,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.940869,77.617338,True,359.1,3.58,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.934843,77.618977,True,31.0,3.01,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.939025,77.623848,True,48.8,3.22,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.932778,77.629405,True,125.5,2.47,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.928292,77.625403,True,477.9,2.61,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.927725,77.632782,True,328.8,2.83,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.956945,77.618325,True,142.9,3.64,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.963388,77.613958,True,148.1,1.59,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.999157,77.606756,True,428.3,0.92,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.89797,77.60857,True,367.5,1.77,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.892943,77.607763,True,523.5,1.55,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.066653,77.591967,True,214.9,0.79,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.961028,77.592769,True,27.8,2.67,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.967716,77.633611,True,47.3,1.63,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.966979,77.614511,True,76.7,1.53,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.956843,77.602366,True,174.2,2.72,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.009332,77.558303,True,371.8,0.71,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.038823,77.603345,True,255.2,1.89,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.881022,77.649007,True,61.8,0.87,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.904486,77.665443,True,309.6,1.42,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.034192,77.643465,True,208.3,2.17,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.032697,77.646384,True,87.3,1.72,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.074232,77.619256,True,233.2,2.41,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.010454,77.617353,True,203.1,1.69,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.007992,77.618473,True,57.0,2.18,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.046128,77.6367,True,350.9,2.98,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.069738,77.618601,True,605.9,2.76,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.073971,77.623762,True,233.9,1.06,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.908376,77.512241,True,122.2,2.2,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.902943,77.519837,True,603.8,2.42,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.991027,77.577928,True,401.5,1.11,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.988627,77.579628,True,141.0,0.97,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.986383,77.506753,True,609.3,3.27,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.997256,77.487135,True,338.6,2.9,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.994122,77.504857,True,637.8,1.02,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.992065,77.494474,True,86.8,1.71,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.997465,77.497084,True,94.1,2.19,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.003565,77.512783,True,323.4,4.07,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.998359,77.512348,True,197.8,3.25,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.040068,77.610002,True,413.2,1.98,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.945787,77.570674,True,646.9,0.51,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.004425,77.628045,True,170.8,2.08,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.992612,77.62259,True,137.8,2.44,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.995931,77.626685,True,373.5,2.71,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.99435,77.640933,True,145.3,0.8,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.996409,77.628923,True,222.6,1.75,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.992263,77.638176,True,75.2,1.14,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.9231,77.620393,True,152.3,2.7,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.998644,77.583443,True,661.0,0.77,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.994898,77.563541,True,175.1,2.98,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.93974,77.561682,True,622.1,2.59,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.044135,77.56515,True,220.2,2.78,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.904496,77.641582,True,296.8,0.85,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.957475,77.639841,True,376.8,4.42,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.900768,77.657762,True,298.1,0.83,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.949769,77.623145,True,61.5,3.5,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.03426,77.574479,True,297.3,2.17,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.027232,77.580649,True,506.2,1.61,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.946005,77.62476,True,49.0,4.17,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.923388,77.530142,True,666.8,4.79,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.938294,77.534959,True,504.9,2.99,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.014805,77.547609,True,198.4,2.14,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.015913,77.54373,True,204.9,1.96,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.009743,77.636889,True,504.9,2.01,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.999576,77.574699,True,95.5,1.47,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.913578,77.575943,True,300.2,1.24,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.064338,77.639657,True,136.2,1.55,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.868142,77.562822,True,450.8,2.61,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.872075,77.553885,True,202.0,2.77,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.881885,77.555398,True,434.4,2.31,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.878951,77.563697,True,230.0,2.25,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.876677,77.560317,True,298.8,2.56,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.949889,77.599252,True,55.4,3.52,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.921981,77.535855,True,203.2,1.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.997264,77.554486,True,74.6,2.77,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.060746,77.640507,True,120.5,1.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.995935,77.576897,True,40.0,1.14,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.030545,77.609433,True,857.6,1.36,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.032613,77.609617,True,821.0,1.47,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.028151,77.617759,True,15.2,2.72,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.018615,77.605713,True,225.6,1.5,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.016524,77.602403,True,179.6,1.36,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.00997,77.612107,True,151.3,1.65,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.00541,77.613241,True,533.4,2.42,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.952854,77.570331,True,389.2,0.66,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.978654,77.501745,True,199.1,2.27,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.050429,77.627839,True,78.4,2.18,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.987218,77.523096,True,309.4,2.78,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.990056,77.535914,True,788.2,3.15,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.996032,77.525799,True,148.0,3.46,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.990882,77.522331,True,111.1,3.76,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.988186,77.532333,True,1181.0,2.1,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.979877,77.528643,True,120.3,2.54,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.996409,77.522964,True,118.6,3.51,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.993783,77.536036,True,616.5,3.15,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.980718,77.506887,True,393.9,3.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.926862,77.689514,True,187.7,0.82,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.915181,77.600636,True,856.4,1.14,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.908751,77.579864,True,530.1,0.89,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.913835,77.677527,True,214.8,2.59,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.000835,77.631592,True,175.3,2.26,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.91785,77.635235,True,205.7,2.4,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.966002,77.490692,True,223.4,3.18,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.031339,77.590631,True,234.6,1.43,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.019809,77.645252,True,26.0,1.64,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.027942,77.62822,True,343.1,2.25,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.034041,77.630996,True,569.4,1.85,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.004077,77.623655,True,445.9,2.17,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.001463,77.623644,True,478.0,2.47,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.001599,77.619846,True,255.2,1.9,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.004903,77.598699,True,307.2,0.77,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.004568,77.606993,True,109.5,1.14,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.006701,77.603538,True,114.2,1.26,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.008248,77.600105,True,72.4,1.17,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.010056,77.59606,True,391.2,1.44,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.007495,77.581029,True,801.3,1.08,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.982097,77.557871,True,239.4,1.38,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.022956,77.603216,True,364.4,1.76,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.93157,77.588604,True,360.3,0.82,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.941849,77.586898,True,131.4,1.81,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.939904,77.582638,True,187.1,1.46,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.934592,77.542341,True,259.5,2.89,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.946421,77.592088,True,75.6,2.01,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.915573,77.626463,True,165.2,2.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.008211,77.652778,True,454.8,0.92,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.906739,77.609986,True,409.4,1.47,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.925019,77.527642,True,513.2,5.02,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.993861,77.69697,True,88.3,1.36,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.907039,77.569309,True,139.8,1.64,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.912211,77.564076,True,484.4,1.93,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.907837,77.563798,True,52.4,1.57,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.9059,77.558075,True,158.4,1.8,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.899497,77.561331,True,279.9,1.71,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.910206,77.563922,True,264.0,1.65,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.911943,77.561702,True,538.6,3.17,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.970543,77.693229,True,251.7,2.35,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.078279,77.592106,True,310.7,1.0,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.017912,77.590679,True,98.1,1.33,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.007176,77.555956,True,99.5,1.05,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.936197,77.527876,True,141.2,3.58,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.926791,77.513298,True,232.1,3.27,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.005337,77.658185,True,155.9,0.88,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.969376,77.699675,True,459.5,1.4,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.881171,77.611982,True,92.8,1.52,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.951393,77.60071,True,86.8,3.22,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.013475,77.583011,True,751.1,0.86,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.005177,77.552305,True,374.3,2.06,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.988064,77.582005,True,56.4,0.89,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.989888,77.664014,True,283.6,1.9,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.982217,77.665784,True,435.1,1.65,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.942119,77.583983,True,225.2,1.81,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.947916,77.600908,True,202.7,3.27,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.959792,77.600444,True,159.7,3.37,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.979226,77.680936,True,106.1,2.04,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.977456,77.659325,True,322.7,1.09,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.059871,77.585178,True,825.8,2.19,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.951901,77.701236,True,596.5,1.47,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.976875,77.536963,True,969.9,2.93,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.056081,77.641129,True,547.0,2.33,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.059697,77.626098,True,200.9,2.03,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.02716,77.654806,True,76.3,0.64,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.037077,77.641357,True,215.6,4.15,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.919429,77.616976,True,233.9,2.09,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.898255,77.549832,True,502.0,1.71,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.041179,77.629722,True,120.7,2.3,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.865807,77.591192,True,773.8,0.11,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.901348,77.528383,True,522.0,3.55,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.012335,77.633147,True,292.5,2.78,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.009915,77.660272,True,301.7,0.42,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.007114,77.647025,True,163.4,0.87,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.011598,77.629416,True,28.8,2.3,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.014133,77.628611,True,21.2,2.72,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.001441,77.661859,True,175.6,1.8,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.039565,77.576731,True,338.1,3.38,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.071965,77.561077,True,41.6,3.22,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.066771,77.555572,True,352.1,2.51,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.92782,77.556621,True,104.2,4.05,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.025611,77.61106,True,472.3,1.44,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.028778,77.58855,True,234.7,1.34,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.918154,77.619536,True,204.4,2.01,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.039596,77.64454,True,109.4,2.59,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.034122,77.599305,True,95.8,1.55,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.986963,77.575558,True,463.5,1.54,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.930918,77.612813,True,240.4,3.04,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.053147,77.581557,True,195.3,2.23,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.07344,77.605303,True,232.1,2.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.920402,77.606743,True,147.5,1.07,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.904186,77.677852,True,512.6,1.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.018181,77.67165,True,202.3,2.44,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.965971,77.674411,True,108.7,1.14,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.967244,77.680346,True,4.1,2.43,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.897774,77.674508,True,858.7,1.37,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.936357,77.554129,True,152.1,3.17,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.997741,77.541837,True,368.1,1.82,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.998071,77.541464,True,414.8,1.82,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.970893,77.695192,True,447.8,2.15,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.970602,77.698148,True,355.6,1.46,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.993111,77.666677,True,9.5,1.68,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.02587,77.588633,True,111.3,1.88,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.935229,77.6301,True,29.8,2.8,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.05144,77.576034,True,137.0,3.53,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.911963,77.622362,True,110.4,1.71,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.068259,77.556682,True,416.9,2.61,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.992277,77.677326,True,360.1,1.0,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.051788,77.654261,True,515.9,3.41,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.058153,77.650434,True,504.3,2.56,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.871803,77.578559,True,96.7,0.35,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.878508,77.640823,True,263.4,1.72,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.065074,77.554835,True,173.2,2.51,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.914154,77.601634,True,959.7,0.59,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.980009,77.643546,True,431.2,1.59,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.063635,77.58325,True,627.8,1.43,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.974601,77.507928,True,141.9,3.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.969601,77.508202,True,92.3,3.81,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.977486,77.511415,True,161.8,3.57,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.977701,77.498776,True,100.4,2.23,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.97687,77.494442,True,68.7,2.22,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.944729,77.496467,True,550.9,0.71,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.885025,74.866918,True,854.3,0.29,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.856366,74.876975,True,345.6,0.74,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.888369,74.837367,True,745.5,0.37,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.861743,74.832809,True,1011.1,0.91,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.864648,74.860003,True,663.0,1.22,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.872159,74.886759,True,740.3,0.04,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.875211,74.878121,True,1227.5,0.07,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.889729,74.850142,True,793.7,0.26,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.923001,74.831304,True,250.8,1.36,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.873678,74.837406,True,411.1,0.81,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.873623,74.833866,True,221.0,0.81,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.876552,74.83024,True,269.1,0.58,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.860548,74.848063,True,472.8,0.34,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.858221,74.839974,True,511.7,0.51,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.878303,74.855327,True,1190.3,0.56,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.962467,77.638196,True,42.4,2.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.066029,77.619681,True,714.9,2.6,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.06136,77.649389,True,479.6,1.12,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.048634,77.644669,True,215.4,2.78,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.056353,77.652099,True,598.4,2.58,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.993188,77.575342,True,156.8,1.54,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.966456,77.592261,True,193.2,2.0,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.955537,77.592428,True,29.5,2.85,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.977153,77.580031,True,969.7,0.67,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.929273,77.582423,True,887.4,0.2,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.909694,77.586607,True,555.4,1.52,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.958418,77.562916,True,329.2,2.31,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.990987,77.563809,True,20.8,3.09,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.966399,77.535409,True,958.5,2.42,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.952848,77.581964,True,202.7,2.04,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.923815,77.617629,True,120.8,3.04,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.944023,77.608887,True,512.1,2.86,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.961274,77.615294,True,122.5,1.69,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.952925,77.623137,True,121.5,3.64,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.945245,77.627478,True,187.9,3.67,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.967815,77.576627,True,203.0,1.69,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.967544,77.572459,True,202.3,1.55,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.969784,77.57569,True,180.0,1.55,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.958189,77.576815,True,424.4,2.04,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.918259,77.591665,True,271.4,0.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.02272,77.595715,True,409.0,2.01,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.023247,77.588357,True,46.7,1.64,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.995483,77.623926,True,406.7,2.3,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.004237,77.61706,True,482.7,1.65,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.04707,77.553905,True,1112.7,1.33,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.046453,77.54838,True,594.1,0.98,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.027639,77.665937,True,220.4,1.46,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.955257,77.698416,True,842.2,1.28,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.961037,77.700531,True,913.8,0.68,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.971319,77.696477,True,412.1,1.99,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.009069,77.68706,True,385.3,2.25,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.004498,77.660323,True,167.1,0.88,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.034789,77.643524,True,180.5,2.17,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.029946,77.646366,True,110.3,1.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.014162,77.651854,True,739.0,1.21,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.022184,77.553082,True,346.5,1.69,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.908945,77.623904,True,351.1,3.1,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.914001,77.610282,True,702.4,1.38,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.916279,77.556075,True,488.4,2.44,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.906768,77.559502,True,159.9,1.77,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.943349,77.511233,True,415.9,1.36,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.026772,77.5374,True,457.5,1.14,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.929211,77.677042,True,224.0,1.68,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.911623,77.638862,True,57.6,2.48,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.985184,77.562222,True,133.0,1.77,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.001106,77.596958,True,667.5,0.75,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.946637,77.617496,True,151.5,3.96,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.956672,77.615386,True,169.7,3.5,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.011019,77.580864,True,810.2,1.17,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.003905,77.557942,True,262.4,1.24,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.992174,77.591459,True,320.8,0.55,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.925391,77.598892,True,325.5,1.57,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.93119,77.590894,True,137.2,1.18,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.919715,77.577631,True,800.5,0.61,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.926574,77.583504,True,750.2,0.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.925465,77.57755,True,773.1,0.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.923788,77.592243,True,589.0,1.36,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.918999,77.592127,True,354.1,0.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.911785,77.597619,True,571.2,1.51,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.924369,77.624243,True,602.5,3.17,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.062754,77.558513,True,97.4,2.63,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.977086,77.63869,True,627.5,2.18,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.973165,77.638873,True,606.1,2.16,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.959142,77.637791,True,348.8,3.82,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.96218,77.663546,True,392.6,0.87,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.956128,77.657571,True,30.3,1.98,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.958606,77.662337,True,297.7,1.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.0022,77.625181,True,408.8,2.49,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.038218,77.5919,True,774.0,2.44,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.028743,77.575027,True,65.9,1.53,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.040538,77.558832,True,247.5,2.49,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.067129,77.621897,True,668.5,2.52,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.074716,77.609823,True,275.7,2.69,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.075755,77.620343,True,59.4,2.5,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.07258,77.615245,True,313.3,2.69,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.038673,77.646809,True,314.0,3.39,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.022142,77.640337,True,138.8,2.3,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.00741,77.670487,True,180.9,1.59,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.905568,77.545544,True,342.8,1.86,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.037411,77.608206,True,588.6,1.83,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.046697,77.532467,True,634.6,0.61,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.025223,77.652494,True,145.7,1.65,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.027073,77.651152,True,289.3,2.05,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.037691,77.64329,True,92.6,3.05,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.031024,77.551138,True,150.1,3.31,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.03331,77.56682,True,352.3,2.37,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.028317,77.512963,True,750.3,1.87,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.965633,77.565886,True,126.6,1.04,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.986513,77.583077,True,79.7,0.5,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.949846,77.615669,True,108.8,3.18,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.949085,77.618487,True,90.5,3.4,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.969069,77.54278,True,488.3,0.44,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.954105,77.551273,True,224.3,1.39,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.964066,77.638368,True,91.3,2.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.946341,77.539626,True,684.3,1.7,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.940144,77.5445,True,340.9,2.62,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.946687,77.535452,True,757.8,1.35,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.942092,77.592135,True,228.0,1.65,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.023408,77.650412,True,426.1,1.68,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.925005,77.544457,True,249.5,2.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.940641,77.563543,True,841.9,1.29,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.928095,77.548884,True,196.2,3.42,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.027947,77.595071,True,243.1,2.15,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.943746,77.540204,True,531.7,1.91,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.968255,77.664822,True,162.4,1.06,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.901588,77.617627,True,60.5,1.69,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.976475,77.632272,True,8.9,2.42,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.046814,77.573683,True,309.4,3.17,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.922558,77.634474,True,525.7,3.8,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.966418,77.513078,True,11.7,4.27,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.873196,77.614589,True,551.3,1.31,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.967458,77.639638,True,455.2,2.19,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.986475,77.538571,True,681.1,3.38,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.977879,77.62467,True,76.2,2.48,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.998056,77.684862,True,332.5,0.82,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.866907,77.615902,True,319.2,1.03,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.996362,77.67245,True,159.1,1.65,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.940702,77.528592,True,527.3,4.06,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.995024,77.506527,True,843.9,3.11,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.929762,77.533327,True,136.1,2.95,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.92006,77.506701,True,367.7,2.68,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.984549,77.511805,True,188.0,3.17,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.003129,77.551153,True,393.3,2.56,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.988179,77.552687,True,490.1,2.71,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.035192,77.577122,True,348.1,2.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.022213,77.57811,True,668.4,1.16,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.999786,77.673158,True,429.1,1.77,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.99178,77.69075,True,90.0,1.6,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.914079,77.618886,True,226.3,1.77,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.96781,77.671548,True,128.8,1.14,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.97787,77.516101,True,253.0,3.36,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.978413,77.542719,True,427.4,1.55,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.025056,77.63471,True,376.5,2.68,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.967507,77.530193,True,379.3,3.04,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.971909,77.534246,True,989.9,2.76,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.972517,77.531084,True,758.7,2.76,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.000796,77.5364,True,542.8,4.46,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.026848,77.576465,True,257.9,1.59,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.999083,77.597123,True,479.5,0.88,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.97647,77.528243,True,261.7,2.54,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.977161,77.536112,True,870.5,2.93,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.968941,77.643711,True,302.1,1.78,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.875925,77.547188,True,418.2,2.49,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.88844,77.580509,True,935.3,0.3,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.8947,77.582536,True,394.0,0.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.000037,77.559011,True,160.0,1.38,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.89256,77.578665,True,435.3,0.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.974606,77.67563,True,455.5,2.52,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.883086,77.570895,True,428.5,0.61,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.954841,77.649104,True,181.2,5.17,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.023374,77.561116,True,83.5,1.62,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.050325,77.60608,True,442.6,2.16,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.073717,77.566977,True,175.8,1.67,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.040022,77.679625,True,386.9,5.22,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.963347,77.680033,True,380.1,2.29,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.019415,77.679281,True,130.0,2.15,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.978666,77.690793,True,198.5,2.37,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.963033,77.669231,True,273.2,0.6,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.963786,77.671227,True,273.3,0.75,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.912986,77.60378,True,908.3,0.18,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.933659,77.590924,True,283.5,1.31,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.918826,77.634118,True,302.3,3.26,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.91434,77.631707,True,68.0,2.53,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.958467,77.654819,True,300.7,2.75,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.975233,77.652126,True,317.3,1.23,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.973936,77.650998,True,154.5,1.23,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.908881,77.648316,True,380.1,1.57,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.955934,77.651109,True,401.5,4.82,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.905811,77.632374,True,22.2,1.38,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.909083,77.641409,True,333.7,2.16,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.92245,77.613893,True,110.8,3.02,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.888913,77.655572,True,885.6,1.64,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.939333,77.553982,True,458.7,3.05,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.953064,77.653202,True,151.1,4.19,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.99308,77.675359,True,271.4,1.43,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.986755,77.635328,True,374.8,1.8,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.981694,77.648371,True,718.5,1.35,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.933863,77.583034,True,618.2,0.72,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.914616,77.566151,True,370.3,1.19,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.901218,77.555081,True,87.9,1.8,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.97096,77.652738,True,146.0,1.28,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.956628,77.642743,True,97.8,5.05,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.979579,77.641551,True,509.1,1.76,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.980162,77.605818,True,519.6,1.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.943102,77.655627,True,248.3,3.26,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.999553,77.628189,True,383.0,2.8,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.877349,77.602803,True,544.6,1.07,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.965924,77.643362,True,87.3,2.11,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.975876,77.653789,True,204.9,1.02,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.968728,77.577802,True,326.3,1.36,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.877502,77.584549,True,602.6,0.15,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.966127,77.667132,True,37.6,0.75,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.884342,77.649492,True,435.3,0.87,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.920758,77.603333,True,313.8,1.07,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.98149,77.643142,True,601.9,1.48,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.031992,77.628079,True,282.6,2.29,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.019543,77.683127,True,305.4,2.22,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.958343,77.646836,True,111.4,4.62,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.970898,77.626927,True,305.0,2.76,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.963253,77.615086,True,56.0,1.53,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.965658,77.614268,True,17.4,1.48,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.897971,77.570085,True,584.2,1.6,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.002916,77.694562,True,238.6,1.92,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.947934,77.562393,True,301.6,2.58,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.963795,77.656623,True,371.9,1.38,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.956222,77.63719,True,575.1,2.98,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.975255,77.638813,True,666.5,2.3,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.988793,77.647108,True,891.0,0.88,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.981064,77.625675,True,268.6,3.41,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.977581,77.625579,True,117.1,2.48,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.975769,77.622818,True,227.4,2.03,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.977573,77.618269,True,115.8,2.5,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.888614,77.533818,True,433.0,3.3,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.996587,77.698343,True,193.0,1.57,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.986937,77.623225,True,136.2,2.85,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.048224,77.579307,True,146.1,3.25,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.034109,77.619803,True,544.0,2.07,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.887209,77.596049,True,585.4,0.05,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.962321,77.505723,True,487.4,4.27,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.967685,77.533047,True,697.1,3.04,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.06328,77.641808,True,161.7,1.77,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.998826,77.547536,True,314.7,2.33,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.001202,77.546024,True,206.4,2.44,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.011315,77.544697,True,122.0,2.13,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.067951,77.636604,True,320.5,1.52,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.94326,77.49073,True,186.9,1.65,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.007806,77.549642,True,326.4,1.6,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.951017,77.610919,True,145.4,2.78,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.070188,77.601188,True,322.8,2.65,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.058859,77.623258,True,92.6,1.86,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.05641,77.60243,True,418.8,1.67,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.053314,77.603828,True,776.3,2.27,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.028527,77.60916,True,821.5,1.83,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.008358,77.594606,True,553.7,0.54,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.020024,77.609289,True,169.9,2.14,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.018785,77.615114,True,29.0,2.04,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.034699,77.594456,True,299.7,1.89,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.969449,77.562527,True,363.3,0.41,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.96896,77.545613,True,177.4,0.56,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.957893,77.546445,True,669.2,1.15,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.965364,77.555864,True,77.6,0.85,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.001385,77.607948,True,156.5,1.22,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.8967,77.612427,True,17.4,1.69,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.021568,77.630956,True,223.1,2.86,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.000972,77.551954,True,321.3,2.1,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.994661,77.553299,True,341.5,2.78,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.987922,77.546791,True,91.7,1.81,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.070256,77.583845,True,387.9,0.65,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.999637,77.639603,True,674.5,1.57,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.929263,77.523291,True,328.8,3.96,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.927333,77.51825,True,603.3,3.65,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.908359,77.520906,True,694.7,2.12,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.907138,77.509373,True,142.9,2.2,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.921642,77.514219,True,163.9,2.55,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.965374,77.606086,True,675.5,1.09,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.963171,77.598018,True,265.5,2.84,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.994632,77.616582,True,127.7,2.5,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.002347,77.546267,True,84.9,2.46,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.925918,77.632535,True,482.6,3.03,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.071787,77.62477,True,501.1,1.07,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.897489,77.625087,True,419.7,1.94,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.896396,77.537786,True,277.3,2.28,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.041247,77.649801,True,340.8,3.99,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.043693,77.648143,True,79.1,3.7,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.00317,77.632612,True,27.7,1.01,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.997292,77.656327,True,217.7,1.28,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.997274,77.652762,True,98.9,0.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.928825,77.630301,True,431.9,2.79,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.96963,77.5968,True,363.4,2.23,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.957423,77.636602,True,580.4,3.44,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.040677,77.613329,True,122.1,1.69,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.995105,77.568377,True,343.9,2.59,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.914447,77.613753,True,313.1,1.75,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.907479,77.651067,True,438.7,1.3,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.017489,77.591903,True,213.0,1.27,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.997179,77.529404,True,72.7,3.78,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.912839,77.593493,True,150.7,0.9,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.904637,77.597643,True,193.1,1.26,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.007077,77.600405,True,0.3,1.09,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.048762,77.626712,True,118.4,4.2,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.900865,77.563106,True,161.7,1.64,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.928663,77.639603,True,106.2,2.94,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.976329,77.664558,True,52.2,1.2,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.93214,77.532639,True,166.6,3.01,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.969143,77.700039,True,488.7,1.4,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.030857,77.504711,True,427.2,1.56,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.970095,77.656115,True,23.4,1.14,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.063405,77.640563,True,175.4,1.77,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.895066,77.634582,True,416.9,1.41,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.929726,77.585493,True,554.6,0.28,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.008104,77.641848,True,459.8,0.8,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.007175,77.642654,True,541.6,0.8,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.03645,77.597527,True,386.4,2.37,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.020125,77.590005,True,113.3,1.39,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.991486,77.661368,True,211.9,1.82,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.992859,77.669829,True,96.8,1.56,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.062095,77.551773,True,145.6,1.9,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.979708,77.49773,True,106.2,1.89,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.939193,77.494989,True,197.6,1.09,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.846804,74.843018,True,798.4,0.47,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.845318,74.84716,True,1106.5,0.29,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.923549,74.848183,True,276.5,1.33,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.924507,74.853015,True,270.6,0.19,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.850508,74.869744,True,359.6,1.33,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.88477,74.86077,True,1076.8,0.29,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.879009,74.827776,True,656.2,0.46,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.846697,74.850266,True,1078.4,0.24,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.925347,74.857704,True,778.5,0.04,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.940428,74.851655,True,1017.3,0.73,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.854357,74.8535,True,733.3,0.81,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.886612,74.824772,True,1536.4,0.46,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.000141,74.820671,True,746.9,0.68,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.924094,74.846129,True,509.3,1.33,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.925492,74.843548,True,681.7,1.55,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.868656,74.870594,True,217.3,1.37,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.908286,74.842361,True,1130.3,0.43,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.872222,74.855508,True,928.1,0.56,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.177101,76.308742,True,1242.2,0.38,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.178651,76.330396,True,372.4,0.6,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.023752,76.305771,True,334.2,2.17,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.031517,76.300342,True,488.3,1.2,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.081357,76.364434,True,827.7,2.01,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.092187,76.353033,True,446.9,1.33,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.069894,76.363506,True,668.0,1.17,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.088657,76.361176,True,266.5,2.94,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.16179,76.368954,True,319.3,1.2,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.025155,76.311355,True,184.6,2.17,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.179239,76.302263,True,315.4,1.43,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.033641,76.274049,True,552.7,2.23,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.114174,76.346399,True,133.3,1.26,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.183748,76.346237,True,341.8,0.82,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.009483,76.306543,True,1037.0,1.29,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.011584,76.321608,True,241.9,1.29,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.00891,76.32635,True,419.6,1.29,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.036866,76.319302,True,1569.6,0.87,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.009331,76.315795,True,180.1,1.29,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.033578,76.313511,True,828.7,0.87,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.041437,76.265566,True,1016.2,0.95,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.053054,76.272122,True,995.4,0.53,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.05255,76.277411,True,708.0,0.53,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.046922,76.29593,True,279.1,2.07,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.036577,76.29594,True,586.3,2.61,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.11341,76.335425,True,174.1,0.77,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.132015,76.388558,True,53.9,1.6,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.13687,76.394367,True,320.1,4.13,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.193343,76.381007,True,799.8,0.87,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.182916,76.406242,True,301.6,3.66,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.168306,76.43252,True,169.9,3.93,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.194439,76.342309,True,226.3,1.14,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.16879,76.427057,True,113.7,3.54,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.142504,76.405887,True,108.4,2.43,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.179976,76.423963,True,526.6,1.44,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.178334,76.423228,True,434.4,2.05,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.176463,76.430934,True,408.3,2.11,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.16066,76.421985,True,46.2,5.49,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.174105,76.407554,True,185.0,2.34,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.133852,76.403469,True,413.5,1.05,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.177099,76.371957,True,457.7,2.29,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.180485,76.289466,True,179.6,2.67,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.186544,76.309382,True,387.5,2.94,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.023371,76.312866,True,263.5,2.17,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.046362,76.363751,True,797.8,0.5,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.060723,76.362794,True,65.8,1.65,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.061153,76.344977,True,1326.0,1.09,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.065003,76.347787,True,880.2,0.57,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.061879,76.38202,True,13.1,3.38,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.047695,76.2976,True,445.8,1.54,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.200474,76.304309,True,272.5,3.34,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.161956,76.396579,True,91.3,4.32,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.02522,76.318144,True,879.6,2.17,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.680052,76.505755,True,826.1,2.02,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.597326,76.527449,True,595.7,1.44,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.565042,76.570534,True,157.8,1.57,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.522505,76.573041,True,428.3,26.2,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.626754,76.512302,True,234.2,1.12,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.524763,76.524727,True,545.6,2.24,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.64834,76.520926,True,406.2,3.38,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.579396,76.51965,True,339.8,2.89,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.585612,76.595134,True,1416.3,0.78,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.587393,76.542971,True,597.0,2.2,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.592728,76.522046,True,872.2,1.43,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.58813,76.489388,True,95.0,2.86,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.606249,76.513615,True,768.9,2.53,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.613103,76.560045,True,470.3,3.06,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.592118,76.437436,True,26.7,5.05,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.623871,76.512368,True,252.0,0.86,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.586629,76.570899,True,96.0,1.17,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.617436,76.532735,True,190.7,1.76,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.549281,76.605201,True,214.0,4.65,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.577688,76.543219,True,452.7,2.21,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.685508,76.505527,True,722.6,1.98,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.619237,76.475631,True,65.8,7.08,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.611927,76.545258,True,387.4,1.82,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.606852,76.47783,True,221.9,3.7,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.605497,76.513921,True,741.2,2.47,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.612605,76.507367,True,138.8,1.23,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.605743,76.529663,True,463.2,2.02,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.601064,76.492295,True,42.9,3.92,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.609278,76.487118,True,160.6,4.54,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.581146,76.474249,True,297.1,5.51,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.585379,76.528954,True,273.2,2.2,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.567069,76.519242,True,2.9,2.11,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.57702,76.435063,True,45.3,7.25,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.590785,76.564246,True,448.9,1.8,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.583833,76.483607,True,182.2,2.34,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.603848,76.524103,True,46.3,2.32,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.587727,76.517658,True,271.0,1.86,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.642246,76.509164,True,468.1,3.53,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.591535,76.510536,True,170.2,2.43,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.592214,76.451302,True,1.4,4.41,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.641191,76.496977,True,5.5,7.79,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.675584,76.523544,True,687.7,1.9,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.627492,76.429447,True,45.5,3.47,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.641411,76.430295,True,472.0,4.76,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.631574,76.514737,True,331.4,1.0,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.655751,76.506624,True,727.9,3.25,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.573631,76.505477,True,18.2,3.76,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.648207,76.509965,True,201.4,3.68,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.552554,76.512912,True,465.9,0.63,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.638154,76.50554,True,331.9,4.22,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.639575,76.521613,True,164.6,3.24,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.589086,76.448276,True,14.8,6.11,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.576886,76.442226,True,2.0,5.72,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.574919,76.452011,True,14.1,3.32,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.634139,76.508746,True,336.9,1.59,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.592722,76.48536,True,76.6,4.16,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.591646,76.48772,True,287.2,3.35,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.630232,76.43009,True,197.2,4.63,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.648029,76.430733,True,183.2,6.93,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.578273,76.502011,True,91.6,3.44,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.59529,76.516819,True,407.9,1.67,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.570203,76.492636,True,9.5,4.6,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.578366,76.492923,True,103.5,3.07,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.578894,76.4401,True,51.9,6.11,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.676341,76.45442,True,7.9,6.32,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.581637,76.438453,True,9.7,5.4,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.688392,76.53427,True,271.6,3.0,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.68468,76.538561,True,231.3,1.83,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.584831,76.491831,True,416.1,2.33,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.578112,76.614512,True,56.2,1.29,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.57143,76.624352,True,592.6,1.63,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.58285,76.608546,True,163.7,2.53,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.625085,76.487526,True,16.9,8.34,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.616084,76.458764,True,13.4,7.06,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.606159,76.494547,True,45.7,4.42,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.604553,76.489068,True,10.5,5.47,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.610394,76.493492,True,218.6,4.67,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.5776,76.50605,True,10.9,4.18,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.603395,76.439881,True,12.5,5.6,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.603611,76.433409,True,54.0,5.16,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.605702,76.46585,True,1.6,5.52,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.512129,76.592997,True,393.2,24.45,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.525319,76.551014,True,458.5,27.28,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.538638,76.570039,True,378.3,25.52,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.538543,76.564613,True,599.6,26.38,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.525892,76.595987,True,503.1,25.91,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.533702,76.580581,True,352.5,26.2,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.532925,76.588635,True,307.5,26.62,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.524689,76.593819,True,778.4,25.83,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.536338,76.521507,True,573.0,0.68,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.557742,76.516985,True,711.8,1.22,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.554023,76.517604,True,292.2,0.44,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.532786,76.522937,True,539.8,0.84,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.571799,76.498515,True,9.9,2.77,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.583032,76.510772,True,276.8,2.95,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.615985,76.432467,True,21.6,5.97,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.580292,76.503449,True,150.6,4.48,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.621337,76.430209,True,33.1,4.17,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.571495,76.435269,True,6.1,6.26,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.697772,76.509188,True,213.5,2.25,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.581068,76.504011,True,44.5,4.61,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.583877,76.50569,True,154.6,3.23,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.686585,76.537436,True,110.6,2.33,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.51181,76.552512,True,100.6,27.27,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.549812,76.608295,True,157.4,3.72,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.672771,76.5679,True,621.7,0.41,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.675689,76.539055,True,528.0,1.58,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.593508,76.48147,True,201.5,3.76,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.589632,76.481383,True,3.4,2.74,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.581381,76.488652,True,220.9,3.53,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.59512,76.474013,True,27.3,4.72,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.586694,76.520777,True,264.4,2.33,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.581311,76.484554,True,235.3,3.57,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.574578,76.422934,True,3.7,4.45,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.634489,76.42228,True,415.2,0.2,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.594203,76.427517,True,78.4,2.22,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.502669,76.508226,True,45.0,6.23,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.674861,76.561225,True,835.1,0.41,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.56768,76.616129,True,398.7,1.87,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.588767,76.610944,True,113.0,2.7,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.606225,76.616184,True,163.9,0.7,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.553328,76.506104,True,461.3,0.62,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.567552,76.574699,True,395.2,0.99,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.567025,76.578643,True,356.8,0.47,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.506905,76.483079,True,159.5,0.84,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.560991,76.612141,True,238.2,2.44,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.554777,76.532392,True,471.7,2.06,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.554432,76.529458,True,586.4,1.79,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.53167,76.50814,True,16.0,2.28,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.531788,76.511988,True,419.9,1.66,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.658012,76.591729,True,211.8,1.82,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.581506,76.520613,True,354.2,2.89,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.597529,76.53767,True,39.8,2.34,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.593737,76.545162,True,42.1,3.68,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.58908,76.552783,True,502.4,2.36,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.566661,76.541281,True,218.0,2.39,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.528095,76.519018,True,769.7,1.77,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.507054,76.519104,True,2.4,3.18,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.64668,76.430599,True,275.3,5.62,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.544952,76.518813,True,721.0,0.44,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.537224,76.551042,True,341.7,27.01,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.54911,76.529082,True,432.2,1.22,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.548147,76.581035,True,346.7,2.13,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.03386,80.254549,True,861.7,3.59,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.044324,80.249846,True,308.2,4.03,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.049732,80.258203,True,1677.2,2.78,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.028629,80.240256,True,76.9,4.41,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.031024,80.2583,True,348.2,3.62,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.04131,80.260472,True,981.4,2.78,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.031647,80.270017,True,504.4,3.62,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.025844,80.262788,True,295.9,3.62,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.056783,80.236404,True,898.9,1.64,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.062063,80.240487,True,343.7,3.82,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.049207,80.224283,True,543.9,0.48,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.020817,80.223954,True,615.2,0.78,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.034268,80.261791,True,264.2,2.78,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.029837,80.275738,True,793.9,3.62,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.055472,80.263971,True,1230.7,2.95,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.060429,80.27507,True,575.7,2.9,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.058783,80.255711,True,373.5,3.64,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.071202,80.26696,True,1276.0,2.87,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.072832,80.257691,True,598.0,3.47,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.0742,80.279362,True,607.4,22.59,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.071745,80.243797,True,403.3,3.98,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.019669,80.270652,True,442.0,3.62,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.056989,80.20373,True,524.7,1.38,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.07214,80.220545,True,334.3,1.19,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.074371,80.208131,True,1281.5,0.72,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.088249,80.20734,True,561.1,3.36,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.103585,80.192042,True,847.7,4.02,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.099531,80.220238,True,205.4,4.9,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.112124,80.245022,True,592.6,3.99,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.101926,80.278777,True,575.6,21.97,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.008993,80.253863,True,641.3,35.75,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.999691,80.268226,True,2367.1,2.78,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.00645,80.257779,True,1088.6,36.59,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.014186,80.226688,True,1159.8,33.6,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.00871,80.220365,True,1436.1,33.51,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.01937,80.243551,True,524.3,3.56,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.032326,80.228078,True,326.6,1.47,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.029384,80.234283,True,195.6,1.74,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.077751,80.216713,True,1061.2,4.07,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.078667,80.227255,True,992.0,3.96,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.083215,80.237986,True,209.4,4.64,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.092092,80.282243,True,870.5,19.29,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.086349,80.272732,True,161.2,22.74,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.114619,80.294028,True,2500.4,18.62,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.113047,80.258722,True,542.7,22.76,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.108047,80.269908,True,148.2,22.29,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.11363,80.281481,True,1173.6,19.59,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.01407,80.209121,True,110.1,33.51,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.025258,80.220424,True,465.2,1.51,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.022615,80.230809,True,117.5,1.47,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.019511,80.228897,True,523.2,0.78,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.004044,80.250938,True,330.7,35.98,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.998773,80.259912,True,1149.9,35.75,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.040107,80.25492,True,954.1,3.25,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.035959,80.253442,True,930.0,3.93,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.043707,80.253316,True,699.2,4.03,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.085212,80.225889,True,396.2,4.22,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.094079,80.192298,True,210.3,4.0,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.094616,80.23541,True,766.9,5.57,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.089344,80.28197,True,786.6,19.63,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.066503,80.281598,True,53.8,2.9,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.050851,80.259732,True,1623.8,2.78,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.083514,80.184078,True,652.3,1.31,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.111548,80.184627,True,170.1,2.31,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.024921,80.277687,True,426.7,3.62,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.013467,80.230278,True,1033.0,33.6,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.127767,80.289585,True,1658.8,18.62,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.130819,80.256182,True,396.0,3.17,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.112276,80.289381,True,2003.9,18.62,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.142953,80.295574,True,1640.4,18.62,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.11809,80.291473,True,2132.2,18.62,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.133866,80.290359,True,1540.4,18.62,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.138415,80.297156,True,2017.0,18.62,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.100843,80.262625,True,441.7,22.87,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.084295,80.262274,True,1077.8,22.55,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.089327,80.255033,True,215.2,4.48,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.115848,80.229582,True,919.9,3.67,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.036329,80.219548,True,1090.5,0.76,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.051122,80.224758,True,325.2,0.48,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.033619,80.187309,True,1059.0,0.91,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.029861,80.178033,True,538.3,1.67,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.053773,80.198937,True,797.4,1.14,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.070378,80.226807,True,307.5,1.44,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.064553,80.219964,True,243.7,2.6,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.115742,80.224927,True,1261.0,3.67,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.068839,80.183899,True,429.7,1.81,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.016648,80.191188,True,712.1,0.59,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.08627,80.237039,True,58.6,4.64,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.084541,80.231106,True,213.9,4.22,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.048697,80.228114,True,629.2,0.48,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.052264,80.191693,True,604.7,1.35,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.049755,80.202848,True,1316.2,1.14,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.046986,80.251936,True,552.1,4.03,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.084932,80.27872,True,470.6,23.05,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.00794,80.226399,True,2411.9,32.97,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.084414,80.269277,True,575.9,22.69,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.008735,80.260852,True,1400.7,36.59,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.004551,80.258729,True,1188.7,36.59,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.007178,80.261545,True,1504.7,36.59,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.002057,80.260695,True,1333.9,35.75,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.002787,80.258125,True,1076.0,35.75,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.055565,80.223336,True,299.4,1.47,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.076126,80.270781,True,595.2,24.89,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.18183,80.235098,True,448.0,3.49,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.984907,80.240407,True,546.6,33.35,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.087322,80.258079,True,600.9,23.24,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.978757,80.25546,True,190.0,32.97,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.976383,80.256519,True,331.7,32.97,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.003406,80.253094,True,549.3,35.75,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.00328,80.262057,True,1513.9,35.75,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.001807,80.262981,True,1739.6,2.78,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.185479,80.292431,True,367.5,21.04,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.05672,80.279743,True,71.2,2.78,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.090628,80.262142,True,374.4,22.87,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.107125,80.263442,True,98.9,22.29,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.096958,80.248722,True,39.3,5.65,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.082917,80.261558,True,1223.3,22.55,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.004176,80.273289,True,1008.3,3.62,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.053764,80.201233,True,850.5,1.14,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.024245,80.206551,True,502.6,1.32,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.08667,80.2165,True,736.0,3.62,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.089406,80.216516,True,450.5,3.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.08683,80.221636,True,602.1,4.22,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.015472,80.209408,True,107.0,0.54,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.082819,80.243328,True,275.2,4.64,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.029642,80.240377,True,91.7,4.41,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.028186,80.243314,True,265.7,4.41,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.124113,80.204628,True,306.2,4.13,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.118881,80.167754,True,505.7,1.35,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.027831,80.262238,True,191.0,3.62,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.021125,80.254118,True,175.6,2.78,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.020631,80.244128,True,383.7,3.61,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.015421,80.245999,True,260.2,3.46,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.018147,80.245819,True,298.6,3.56,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.049074,80.271599,True,672.4,2.78,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.096959,80.266632,True,38.7,22.87,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.105469,80.262158,True,110.1,22.87,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.10851,80.264024,True,265.4,22.29,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.104776,80.266189,True,96.6,22.87,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.08945,80.24282,True,398.0,4.5,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.070316,80.228295,True,238.8,1.19,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.167864,80.243692,True,861.9,3.53,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.977378,80.253883,True,25.9,32.97,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.149309,80.200991,True,221.2,1.16,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.074718,80.168221,True,809.7,0.67,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.134623,80.197848,True,254.4,4.05,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.144194,80.187217,True,556.0,0.18,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.175401,80.218332,True,341.6,2.7,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.975555,80.256908,True,387.9,32.97,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.979583,80.249444,True,478.4,32.97,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.980955,80.250875,True,308.1,33.1,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.038989,80.248111,True,255.4,4.1,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.002196,80.265283,True,1976.5,2.78,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.059296,80.271022,True,1028.4,2.78,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.021979,80.26783,True,172.5,3.62,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.024366,80.261062,True,213.9,3.62,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.097796,80.198932,True,88.8,4.0,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.083498,80.216474,True,1078.6,3.62,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.083593,80.214115,True,1011.6,3.62,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.986411,80.229321,True,726.1,33.35,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.98651,80.227991,True,621.2,33.35,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.98271,80.232297,True,729.6,33.28,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.037274,80.188148,True,1805.2,0.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.035716,80.188453,True,1115.1,1.02,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.035212,80.185102,True,1440.8,0.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.037242,80.185137,True,1640.6,0.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.034764,80.187437,True,1522.5,0.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.03673,80.186351,True,1655.9,0.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.036349,80.18065,True,1312.4,0.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.034759,80.182392,True,1250.7,0.45,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.006022,80.196728,True,5705.3,32.97,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.07855,80.239163,True,717.5,4.64,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.151597,80.298777,True,1550.6,18.62,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.106734,80.276481,True,451.4,22.29,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.997872,80.269171,True,2534.5,2.78,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.109268,80.272188,True,139.5,22.29,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.077665,80.222254,True,961.2,4.67,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.037829,80.231836,True,779.7,1.32,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.99142,80.212059,True,210.7,34.19,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.040797,80.20298,True,201.7,0.57,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.173019,80.292241,True,229.5,21.04,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.084269,80.200646,True,1011.2,4.0,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.10285,80.168061,True,813.1,0.73,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.155947,80.222026,True,1066.9,0.64,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.131435,80.181667,True,879.6,0.81,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.141259,80.180872,True,784.0,0.02,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.095145,80.183421,True,954.2,0.64,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.120899,80.22951,True,506.2,1.31,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.071519,80.199809,True,1078.4,0.64,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.050384,80.21177,True,1093.9,1.14,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.082347,80.170216,True,289.2,0.67,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.177374,76.413507,True,89.2,2.18,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.555464,76.513533,True,669.1,0.5,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.498062,76.572799,True,1594.7,24.55,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.589902,76.522435,True,639.6,1.88,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.667844,76.532861,True,132.7,2.12,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.602543,76.517489,True,234.1,1.75,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.594058,76.50207,True,25.9,2.72,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.594997,76.469288,True,240.6,4.51,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.593729,76.502981,True,24.8,3.28,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.614753,76.55649,True,394.6,2.92,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.63257,76.505952,True,382.6,2.51,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.607506,76.433417,True,5.6,5.03,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.578312,76.499,True,235.2,3.6,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.633461,76.467631,True,2.8,11.15,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.626516,76.440209,True,5.1,5.22,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.608209,76.510165,True,450.5,1.47,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.605145,76.470565,True,4.9,5.63,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.532419,76.558058,True,122.3,26.6,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.536665,76.513096,True,307.2,1.92,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.509124,76.584075,True,300.8,24.88,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.674034,76.532552,True,311.4,1.6,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.583352,76.508136,True,420.7,3.71,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.584537,76.501211,True,9.5,2.94,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.589187,76.570837,True,242.0,1.34,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.562304,76.529466,True,446.9,1.96,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.547154,76.575595,True,209.7,3.12,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.024478,80.253937,True,168.7,3.46,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.035927,80.21457,True,812.5,0.13,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.064513,80.283118,True,220.7,2.9,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.112588,80.208138,True,1183.5,3.46,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.088497,80.278309,True,477.2,22.98,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.121534,80.283791,True,1210.3,18.62,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.02994,80.205619,True,420.1,0.77,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.049974,80.220129,True,764.5,1.61,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.052104,80.250007,True,377.0,3.22,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.003549,80.244317,True,224.7,35.98,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.034499,80.247447,True,367.9,4.2,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.086926,80.219444,True,772.1,4.22,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.030853,80.245009,True,327.5,4.54,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.083715,80.211354,True,990.9,3.36,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.067361,80.276799,True,542.7,2.9,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.012641,80.198992,True,804.5,33.51,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.942187,77.574258,True,684.8,0.96,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.976794,77.590082,True,338.4,0.76,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.86981,74.843008,True,1158.6,0.46,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.001552,77.629908,True,123.0,1.8,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.9855,77.6055,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.9918,77.6907,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.9913,77.6889,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.8832,77.5825,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.8854,77.5854,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.883,77.5838,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.9326,77.5751,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.9145,77.6419,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.0365,77.5975,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.0288,77.5885,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.9353,77.6295,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.8983,74.8355,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.9072,74.8306,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.908,74.8614,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.8907,74.8888,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.8936,74.8602,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.8979,74.8616,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.8977,74.8437,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.8976,74.8771,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.9126,74.8625,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.9702,74.9388,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3507,74.7037,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3203,74.7583,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3453,74.7713,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3597,74.7631,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3478,74.7312,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3365,74.7298,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3281,74.765,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3412,74.7408,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.353,74.7101,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.067,76.2989,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0166,76.3427,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0111,76.3459,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0678,76.2836,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0268,76.3693,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.1389,76.4536,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.1029,76.298,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.1015,76.2863,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.1006,76.2786,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0772,76.3185,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.1238,76.2447,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0778,76.2709,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0493,76.2629,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0333,76.3241,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.054,76.3029,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0577,76.2757,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.059,76.266,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0788,76.2746,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.1081,76.2476,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0167,76.3692,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0427,76.3543,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0534,76.4316,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.1555,76.2844,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.1223,76.4598,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0079,76.3546,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0311,76.344,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0436,76.3211,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.1013,76.2506,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0915,76.2616,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0307,76.3709,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0918,76.3181,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.1479,76.3213,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.1349,76.2478,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.15,76.2633,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.1378,76.2691,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.1386,76.2851,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.1552,76.2954,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.156,76.3196,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.1558,76.3162,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.1562,76.3111,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.1562,76.3085,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.1177,76.2834,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.1217,76.2981,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.0354,76.362,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+9.5829,76.6085,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+9.5776,76.5061,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+9.6057,76.4659,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+9.4904,76.4867,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.9859,80.2644,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.0952,80.1672,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.1554,80.2425,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.99,80.2667,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.1591,80.2031,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.0499,80.1654,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.0436,80.2208,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.0371,80.1887,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.038,80.1867,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.0387,80.1809,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.0402,80.1821,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.0385,80.18,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.0376,80.1828,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.0443,80.188,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.0413,80.1872,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.0423,80.1852,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.0785,80.2392,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.1029,80.1681,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7655,79.1165,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7642,79.1132,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7629,79.1262,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7704,79.1225,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7621,79.1317,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7709,79.1363,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7679,79.11,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7563,79.1131,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7569,79.1138,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7752,79.1199,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7535,79.0938,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.766,79.0972,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7507,79.1061,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7455,79.1048,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7817,79.1055,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7955,79.1232,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.8003,79.1256,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.789,79.1169,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7622,79.161,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7717,79.1516,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7651,79.1454,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.8258,79.1363,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.8044,79.1393,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7825,79.1477,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7655,79.1374,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7632,79.1403,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.756,79.1238,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7503,79.1408,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7462,79.1399,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7506,79.136,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7512,79.1298,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+10.7597,79.137,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3421,74.7523,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3285,74.7451,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3762,74.7489,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3489,74.7042,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3089,74.7412,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3365,74.7481,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3482,74.7495,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3298,74.7374,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3412,74.7185,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3215,74.7312,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3592,74.7425,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3512,74.7712,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3581,74.7874,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3526,74.7865,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3685,74.7682,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3392,74.7562,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.2845,74.7421,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.4312,74.7498,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.2245,74.7389,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+13.3515,74.8124,False,350.0,0.0015,Unmapped Local Drain Channel,OSM Spatial Registry
+12.9716,77.5946,True,105.3,1.0,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.0827,80.2707,True,450.8,22.69,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.99,77.5946,True,186.9,0.56,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.5916,76.5222,True,779.6,1.75,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.9141,74.856,True,1086.2,0.19,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+10.108,76.352,True,411.4,1.14,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.98,77.5946,True,290.8,0.8,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.97,77.5946,True,253.5,1.83,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.95,77.5946,True,207.4,3.06,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.97,77.58,True,596.6,1.46,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.97,77.59,True,79.0,2.06,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+9.9312,76.2673,True,74.6,4.73,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+11.2588,75.7804,True,1279.6,1.78,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.4244,75.7382,True,119.2,0.7,stream,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.96,77.58,True,164.4,1.83,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.07,80.2707,True,1281.4,2.78,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.08,80.2707,True,493.1,22.11,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.09,80.2707,True,360.2,23.01,canal,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+13.0827,80.26,True,1041.5,23.24,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer
+12.9716,77.58,True,672.3,0.75,drain,HOTOSM / OpenStreetMap Mapped Waterways Vector Layer

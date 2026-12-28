@@ -1,5 +1,5 @@
 {
-  "training_date": "2026-09-28 00:54:51",
+  "training_date": "2026-10-22 22:52:52",
   "number_of_samples": 6438,
   "features": [
     "rainfall_1h",
@@ -29,6 +29,6 @@
   ],
   "events": 6438,
   "validation_method": "Spatial GroupKFold CV + Platt Sigmoid Probability Calibration",
-  "spatial_roc_auc": 86.31,
-  "temporal_roc_auc": 86.31
+  "spatial_roc_auc": 83.34,
+  "temporal_roc_auc": 83.34
 }

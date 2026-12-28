@@ -5,14 +5,10 @@
       "display_name": "Bengaluru (Karnataka)",
       "center": [12.9716, 77.5946],
       "default_zoom": 12,
-      "bounds": {
-        "lat_min": 12.80,
-        "lat_max": 13.15,
-        "lon_min": 77.45,
-        "lon_max": 77.78
-      },
-      "dem_file": "data/cartodem_bengaluru.tif",
-      "drainage_file": "data/bengaluru_drains.geojson",
+      "bounds": {"lat_min": 12.80, "lat_max": 13.15, "lon_min": 77.45, "lon_max": 77.78},
+      "default_elevation": 900.0,
+      "default_slope": 1.8,
+      "default_builtup_pct": 75.0,
       "boundary_file": "data/bbmp-wards.kml",
       "has_ward_data": true
     },
@@ -21,144 +17,80 @@
       "display_name": "Mangaluru (Karnataka)",
       "center": [12.9141, 74.8560],
       "default_zoom": 13,
-      "bounds": {
-        "lat_min": 12.80,
-        "lat_max": 13.00,
-        "lon_min": 74.75,
-        "lon_max": 74.95
-      },
-      "dem_file": "data/mangaluru_dem.tif",
-      "drainage_file": "data/mangaluru_drains.geojson",
-      "boundary_file": null,
-      "has_ward_data": false
+      "bounds": {"lat_min": 12.80, "lat_max": 13.00, "lon_min": 74.75, "lon_max": 74.95},
+      "default_elevation": 15.0,
+      "default_slope": 2.5,
+      "default_builtup_pct": 55.0
     },
     "Udupi": {
       "id": "udupi",
       "display_name": "Udupi (Karnataka)",
       "center": [13.3409, 74.7421],
       "default_zoom": 13,
-      "bounds": {
-        "lat_min": 13.25,
-        "lat_max": 13.45,
-        "lon_min": 74.65,
-        "lon_max": 74.85
-      },
-      "dem_file": "data/udupi_dem.tif",
-      "drainage_file": null,
-      "boundary_file": null,
-      "has_ward_data": false
+      "bounds": {"lat_min": 13.25, "lat_max": 13.45, "lon_min": 74.65, "lon_max": 74.85},
+      "default_elevation": 18.0,
+      "default_slope": 2.0,
+      "default_builtup_pct": 50.0
     },
     "Kochi": {
       "id": "kochi",
       "display_name": "Kochi (Kerala)",
       "center": [9.9312, 76.2673],
       "default_zoom": 13,
-      "bounds": {
-        "lat_min": 9.80,
-        "lat_max": 10.10,
-        "lon_min": 76.15,
-        "lon_max": 76.40
-      },
-      "dem_file": "data/kochi_dem.tif",
-      "drainage_file": "data/kochi_drains.geojson",
-      "boundary_file": null,
-      "has_ward_data": false
+      "bounds": {"lat_min": 9.80, "lat_max": 10.10, "lon_min": 76.15, "lon_max": 76.40},
+      "default_elevation": 4.0,
+      "default_slope": 0.5,
+      "default_builtup_pct": 65.0
     },
     "Aluva": {
       "id": "aluva",
       "display_name": "Aluva (Kerala)",
-      "center": [10.1004, 76.3570],
+      "center": [10.1080, 76.3520],
       "default_zoom": 13,
-      "bounds": {
-        "lat_min": 10.02,
-        "lat_max": 10.18,
-        "lon_min": 76.28,
-        "lon_max": 76.45
-      },
-      "dem_file": "data/aluva_dem.tif",
-      "drainage_file": null,
-      "boundary_file": null,
-      "has_ward_data": false
+      "bounds": {"lat_min": 10.05, "lat_max": 10.18, "lon_min": 76.30, "lon_max": 76.42},
+      "default_elevation": 12.0,
+      "default_slope": 1.0,
+      "default_builtup_pct": 55.0
     },
     "Kottayam": {
       "id": "kottayam",
       "display_name": "Kottayam (Kerala)",
       "center": [9.5916, 76.5222],
       "default_zoom": 13,
-      "bounds": {
-        "lat_min": 9.50,
-        "lat_max": 9.70,
-        "lon_min": 76.42,
-        "lon_max": 76.62
-      },
-      "dem_file": "data/kottayam_dem.tif",
-      "drainage_file": null,
-      "boundary_file": null,
-      "has_ward_data": false
-    },
-    "Thrissur": {
-      "id": "thrissur",
-      "display_name": "Thrissur (Kerala)",
-      "center": [10.5276, 76.2144],
-      "default_zoom": 13,
-      "bounds": {
-        "lat_min": 10.42,
-        "lat_max": 10.62,
-        "lon_min": 76.12,
-        "lon_max": 76.32
-      },
-      "dem_file": "data/thrissur_dem.tif",
-      "drainage_file": null,
-      "boundary_file": null,
-      "has_ward_data": false
+      "bounds": {"lat_min": 9.50, "lat_max": 9.68, "lon_min": 76.45, "lon_max": 76.60},
+      "default_elevation": 8.0,
+      "default_slope": 1.2,
+      "default_builtup_pct": 45.0
     },
     "Kozhikode": {
       "id": "kozhikode",
       "display_name": "Kozhikode (Kerala)",
       "center": [11.2588, 75.7804],
       "default_zoom": 13,
-      "bounds": {
-        "lat_min": 11.15,
-        "lat_max": 11.35,
-        "lon_min": 75.70,
-        "lon_max": 75.90
-      },
-      "dem_file": "data/kozhikode_dem.tif",
-      "drainage_file": null,
-      "boundary_file": null,
-      "has_ward_data": false
+      "bounds": {"lat_min": 11.18, "lat_max": 11.35, "lon_min": 75.70, "lon_max": 75.88},
+      "default_elevation": 5.0,
+      "default_slope": 1.5,
+      "default_builtup_pct": 65.0
     },
     "Chennai": {
       "id": "chennai",
       "display_name": "Chennai (Tamil Nadu)",
       "center": [13.0827, 80.2707],
       "default_zoom": 12,
-      "bounds": {
-        "lat_min": 12.90,
-        "lat_max": 13.25,
-        "lon_min": 80.10,
-        "lon_max": 80.35
-      },
-      "dem_file": "data/chennai_dem.tif",
-      "drainage_file": "data/chennai_drains.geojson",
-      "boundary_file": null,
-      "has_ward_data": false
+      "bounds": {"lat_min": 12.90, "lat_max": 13.25, "lon_min": 80.10, "lon_max": 80.35},
+      "default_elevation": 7.0,
+      "default_slope": 0.8,
+      "default_builtup_pct": 80.0
     },
     "Madikeri": {
       "id": "madikeri",
-      "display_name": "Madikeri / Coorg (Karnataka)",
+      "display_name": "Madikeri (Karnataka)",
       "center": [12.4244, 75.7382],
       "default_zoom": 13,
-      "bounds": {
-        "lat_min": 12.30,
-        "lat_max": 12.55,
-        "lon_min": 75.60,
-        "lon_max": 75.85
-      },
-      "dem_file": "data/madikeri_dem.tif",
-      "drainage_file": null,
-      "boundary_file": null,
-      "has_ward_data": false
+      "bounds": {"lat_min": 12.35, "lat_max": 12.50, "lon_min": 75.65, "lon_max": 75.85},
+      "default_elevation": 1150.0,
+      "default_slope": 8.5,
+      "default_builtup_pct": 35.0
     }
   }
 }

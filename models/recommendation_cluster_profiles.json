@@ -1,0 +1,939 @@
+{
+  "0": {
+    "cluster_id": 0,
+    "title": "Elevated Urban Ridge & Impervious Plateau",
+    "description": "High-elevation plateau terrain (+10m to +25m above city mean) with dense urban impervious cover (>80% built-up) and low vegetation (<15%). Runoff velocity is moderate, driving overland stormwater down toward downstream catchments.",
+    "primary_focus": "Rooftop rainwater harvesting, permeable paving retrofit, and local infiltration to reduce downstream surge.",
+    "record_count": 2091,
+    "record_percentage": 32.48,
+    "distance_distribution": {
+      "mean_distance_to_centroid": 1.384,
+      "median_distance_to_centroid": 1.254,
+      "max_distance_to_centroid": 10.142,
+      "p95_distance_to_centroid": 2.648,
+      "p99_distance_to_centroid": 3.873
+    },
+    "representative_record": {
+      "event_id": "EVT_Bengaluru_2022-09-05_0598",
+      "location_id": "BLR598",
+      "city": "Bengaluru",
+      "ward_name": "D'Souza_Layout",
+      "event_date": "2022-09-05",
+      "elevation_m": 912.0,
+      "relative_elevation_m": 14.7,
+      "rainfall_24h_mm": 2.5,
+      "built_up_pct": 83.8,
+      "vegetation_pct": 12.8,
+      "twi": 10.77,
+      "drain_distance_m": 363.4,
+      "distance_to_centroid": 0.276
+    },
+    "feature_statistics": {
+      "rainfall_1h": {
+        "median": 0.1,
+        "mean": 0.52,
+        "std": 0.64,
+        "min": 0.0,
+        "max": 4.8,
+        "p25": 0.0,
+        "p75": 0.9,
+        "iqr": 0.9
+      },
+      "rainfall_6h": {
+        "median": 0.1,
+        "mean": 1.66,
+        "std": 2.34,
+        "min": 0.0,
+        "max": 13.8,
+        "p25": 0.0,
+        "p75": 2.2,
+        "iqr": 2.2
+      },
+      "rainfall_24h": {
+        "median": 0.1,
+        "mean": 1.98,
+        "std": 2.91,
+        "min": 0.0,
+        "max": 40.6,
+        "p25": 0.0,
+        "p75": 2.5,
+        "iqr": 2.5
+      },
+      "rainfall_48h": {
+        "median": 0.5,
+        "mean": 7.79,
+        "std": 9.45,
+        "min": 0.0,
+        "max": 81.7,
+        "p25": 0.1,
+        "p75": 17.6,
+        "iqr": 17.5
+      },
+      "rainfall_72h": {
+        "median": 1.6,
+        "mean": 25.59,
+        "std": 41.35,
+        "min": 0.0,
+        "max": 149.5,
+        "p25": 0.2,
+        "p75": 19.2,
+        "iqr": 19.0
+      },
+      "elevation": {
+        "median": 911.0,
+        "mean": 911.42,
+        "std": 26.18,
+        "min": 119.0,
+        "max": 951.0,
+        "p25": 904.0,
+        "p75": 918.0,
+        "iqr": 14.0
+      },
+      "relative_elevation": {
+        "median": 13.7,
+        "mean": 14.95,
+        "std": 9.43,
+        "min": -0.3,
+        "max": 86.4,
+        "p25": 6.7,
+        "p75": 20.7,
+        "iqr": 14.0
+      },
+      "elevation_percentile": {
+        "median": 73.7,
+        "mean": 73.89,
+        "std": 15.17,
+        "min": 43.9,
+        "max": 100.0,
+        "p25": 60.0,
+        "p75": 86.7,
+        "iqr": 26.7
+      },
+      "slope": {
+        "median": 1.8,
+        "mean": 1.8,
+        "std": 0.0,
+        "min": 1.8,
+        "max": 1.8,
+        "p25": 1.8,
+        "p75": 1.8,
+        "iqr": 0.0
+      },
+      "twi": {
+        "median": 10.77,
+        "mean": 10.77,
+        "std": 0.0,
+        "min": 10.77,
+        "max": 10.77,
+        "p25": 10.77,
+        "p75": 10.77,
+        "iqr": 0.0
+      },
+      "built_up_pct": {
+        "median": 86.8,
+        "mean": 82.22,
+        "std": 16.39,
+        "min": 2.7,
+        "max": 100.0,
+        "p25": 76.1,
+        "p75": 93.5,
+        "iqr": 17.4
+      },
+      "vegetation_pct": {
+        "median": 12.9,
+        "mean": 17.11,
+        "std": 16.0,
+        "min": 0.0,
+        "max": 97.2,
+        "p25": 6.2,
+        "p75": 23.5,
+        "iqr": 17.3
+      },
+      "water_pct": {
+        "median": 0.0,
+        "mean": 0.28,
+        "std": 2.19,
+        "min": 0.0,
+        "max": 30.4,
+        "p25": 0.0,
+        "p75": 0.0,
+        "iqr": 0.0
+      },
+      "drain_distance_m": {
+        "median": 346.5,
+        "mean": 378.79,
+        "std": 239.35,
+        "min": 0.3,
+        "max": 1181.0,
+        "p25": 193.1,
+        "p75": 526.1,
+        "iqr": 333.0
+      },
+      "drain_density": {
+        "median": 1.57,
+        "mean": 1.64,
+        "std": 0.84,
+        "min": 0.0,
+        "max": 4.46,
+        "p25": 0.99,
+        "p75": 2.19,
+        "iqr": 1.2
+      }
+    },
+    "city_distribution": {
+      "Bengaluru": 2089,
+      "Mangaluru": 2
+    }
+  },
+  "1": {
+    "cluster_id": 1,
+    "title": "Low-Lying Dense Urban Coastal Plain",
+    "description": "Low-elevation coastal terrain (~10m MSL) with high urban concrete coverage (~70-75% built-up) and moderate-to-high drainage distance (~400-600m). Characterized by high runoff volume and moderate hydraulic gradient.",
+    "primary_focus": "Stormwater collector channel expansion, outfall capacity upgrades, and urban permeable hardscape retrofitting.",
+    "record_count": 932,
+    "record_percentage": 14.48,
+    "distance_distribution": {
+      "mean_distance_to_centroid": 3.195,
+      "median_distance_to_centroid": 2.612,
+      "max_distance_to_centroid": 15.555,
+      "p95_distance_to_centroid": 5.576,
+      "p99_distance_to_centroid": 7.034
+    },
+    "representative_record": {
+      "event_id": "EVT_Chennai_2015-12-01_1138",
+      "location_id": "CHN021",
+      "city": "Chennai",
+      "ward_name": "Egmore",
+      "event_date": "2015-12-01",
+      "elevation_m": 10.0,
+      "relative_elevation_m": 0.0,
+      "rainfall_24h_mm": 41.0,
+      "built_up_pct": 70.2,
+      "vegetation_pct": 29.8,
+      "twi": 9.0,
+      "drain_distance_m": 598.0,
+      "distance_to_centroid": 1.21
+    },
+    "feature_statistics": {
+      "rainfall_1h": {
+        "median": 4.4,
+        "mean": 4.26,
+        "std": 4.07,
+        "min": 0.0,
+        "max": 15.2,
+        "p25": 0.0,
+        "p75": 6.38,
+        "iqr": 6.38
+      },
+      "rainfall_6h": {
+        "median": 13.5,
+        "mean": 12.91,
+        "std": 11.42,
+        "min": 0.0,
+        "max": 44.7,
+        "p25": 0.0,
+        "p75": 17.9,
+        "iqr": 17.9
+      },
+      "rainfall_24h": {
+        "median": 40.6,
+        "mean": 32.79,
+        "std": 29.64,
+        "min": 0.0,
+        "max": 114.5,
+        "p25": 0.0,
+        "p75": 44.1,
+        "iqr": 44.1
+      },
+      "rainfall_48h": {
+        "median": 71.7,
+        "mean": 58.94,
+        "std": 54.69,
+        "min": 0.0,
+        "max": 201.7,
+        "p25": 0.0,
+        "p75": 81.7,
+        "iqr": 81.7
+      },
+      "rainfall_72h": {
+        "median": 90.0,
+        "mean": 82.3,
+        "std": 78.96,
+        "min": 0.0,
+        "max": 287.7,
+        "p25": 0.0,
+        "p75": 131.5,
+        "iqr": 131.5
+      },
+      "elevation": {
+        "median": 10.0,
+        "mean": 15.27,
+        "std": 13.93,
+        "min": 6.0,
+        "max": 95.0,
+        "p25": 10.0,
+        "p75": 10.0,
+        "iqr": 0.0
+      },
+      "relative_elevation": {
+        "median": 0.0,
+        "mean": -0.09,
+        "std": 11.1,
+        "min": -26.6,
+        "max": 62.4,
+        "p25": 0.0,
+        "p75": 0.0,
+        "iqr": 0.0
+      },
+      "elevation_percentile": {
+        "median": 50.2,
+        "mean": 51.05,
+        "std": 16.01,
+        "min": 2.3,
+        "max": 100.0,
+        "p25": 50.2,
+        "p75": 50.5,
+        "iqr": 0.3
+      },
+      "slope": {
+        "median": 1.5,
+        "mean": 1.31,
+        "std": 0.31,
+        "min": 0.8,
+        "max": 1.5,
+        "p25": 0.8,
+        "p75": 1.5,
+        "iqr": 0.7
+      },
+      "twi": {
+        "median": 9.0,
+        "mean": 9.69,
+        "std": 1.14,
+        "min": 9.0,
+        "max": 11.58,
+        "p25": 9.0,
+        "p75": 11.58,
+        "iqr": 2.58
+      },
+      "built_up_pct": {
+        "median": 73.1,
+        "mean": 71.23,
+        "std": 18.53,
+        "min": 13.3,
+        "max": 99.9,
+        "p25": 58.3,
+        "p75": 86.8,
+        "iqr": 28.5
+      },
+      "vegetation_pct": {
+        "median": 25.7,
+        "mean": 27.92,
+        "std": 18.69,
+        "min": 0.1,
+        "max": 86.7,
+        "p25": 12.3,
+        "p75": 41.4,
+        "iqr": 29.1
+      },
+      "water_pct": {
+        "median": 0.0,
+        "mean": 0.36,
+        "std": 2.26,
+        "min": 0.0,
+        "max": 23.4,
+        "p25": 0.0,
+        "p75": 0.0,
+        "iqr": 0.0
+      },
+      "drain_distance_m": {
+        "median": 398.0,
+        "mean": 613.05,
+        "std": 486.06,
+        "min": 25.9,
+        "max": 5705.3,
+        "p25": 350.0,
+        "p75": 798.4,
+        "iqr": 448.4
+      },
+      "drain_density": {
+        "median": 1.19,
+        "mean": 4.85,
+        "std": 9.46,
+        "min": 0.0,
+        "max": 36.59,
+        "p25": 0.0,
+        "p75": 3.48,
+        "iqr": 3.47
+      }
+    },
+    "city_distribution": {
+      "Chennai": 414,
+      "Mangaluru": 210,
+      "Aluva": 102,
+      "Thanjavur": 90,
+      "Udupi": 61,
+      "Kottayam": 55
+    }
+  },
+  "2": {
+    "cluster_id": 2,
+    "title": "Urban Depression Basin with High Moisture Accumulation",
+    "description": "Plateau valley depressions (-8m to -15m below city mean) characterized by high Topographic Wetness Index (>10.5) and high impervious density (>85%). Natural drainage gathers here, causing localized inundation during peak storms.",
+    "primary_focus": "Subsurface attenuation cisterns, dedicated detention storage basins, and grassed bioswales along inlet conduits.",
+    "record_count": 446,
+    "record_percentage": 6.93,
+    "distance_distribution": {
+      "mean_distance_to_centroid": 2.936,
+      "median_distance_to_centroid": 2.5,
+      "max_distance_to_centroid": 14.998,
+      "p95_distance_to_centroid": 5.052,
+      "p99_distance_to_centroid": 5.622
+    },
+    "representative_record": {
+      "event_id": "EVT_Chennai_2021-11-11_1255",
+      "location_id": "CHN138",
+      "city": "Chennai",
+      "ward_name": "E_Block",
+      "event_date": "2021-11-11",
+      "elevation_m": 10.0,
+      "relative_elevation_m": 0.0,
+      "rainfall_24h_mm": 134.8,
+      "built_up_pct": 81.3,
+      "vegetation_pct": 17.7,
+      "twi": 9.0,
+      "drain_distance_m": 772.1,
+      "distance_to_centroid": 1.617
+    },
+    "feature_statistics": {
+      "rainfall_1h": {
+        "median": 27.9,
+        "mean": 27.9,
+        "std": 1.8,
+        "min": 26.1,
+        "max": 29.7,
+        "p25": 26.1,
+        "p75": 29.7,
+        "iqr": 3.6
+      },
+      "rainfall_6h": {
+        "median": 101.15,
+        "mean": 101.15,
+        "std": 7.06,
+        "min": 94.1,
+        "max": 108.2,
+        "p25": 94.1,
+        "p75": 108.2,
+        "iqr": 14.1
+      },
+      "rainfall_24h": {
+        "median": 194.85,
+        "mean": 194.85,
+        "std": 60.12,
+        "min": 134.8,
+        "max": 254.9,
+        "p25": 134.8,
+        "p75": 254.9,
+        "iqr": 120.1
+      },
+      "rainfall_48h": {
+        "median": 287.45,
+        "mean": 287.45,
+        "std": 27.08,
+        "min": 260.4,
+        "max": 314.5,
+        "p25": 260.4,
+        "p75": 314.5,
+        "iqr": 54.1
+      },
+      "rainfall_72h": {
+        "median": 310.35,
+        "mean": 310.35,
+        "std": 37.39,
+        "min": 273.0,
+        "max": 347.7,
+        "p25": 273.0,
+        "p75": 347.7,
+        "iqr": 74.7
+      },
+      "elevation": {
+        "median": 10.0,
+        "mean": 10.0,
+        "std": 0.0,
+        "min": 10.0,
+        "max": 10.0,
+        "p25": 10.0,
+        "p75": 10.0,
+        "iqr": 0.0
+      },
+      "relative_elevation": {
+        "median": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "iqr": 0.0
+      },
+      "elevation_percentile": {
+        "median": 50.2,
+        "mean": 50.2,
+        "std": 0.0,
+        "min": 50.2,
+        "max": 50.2,
+        "p25": 50.2,
+        "p75": 50.2,
+        "iqr": 0.0
+      },
+      "slope": {
+        "median": 1.5,
+        "mean": 1.5,
+        "std": 0.0,
+        "min": 1.5,
+        "max": 1.5,
+        "p25": 1.5,
+        "p75": 1.5,
+        "iqr": 0.0
+      },
+      "twi": {
+        "median": 9.0,
+        "mean": 9.0,
+        "std": 0.0,
+        "min": 9.0,
+        "max": 9.0,
+        "p25": 9.0,
+        "p75": 9.0,
+        "iqr": 0.0
+      },
+      "built_up_pct": {
+        "median": 82.3,
+        "mean": 77.99,
+        "std": 19.22,
+        "min": 1.9,
+        "max": 99.9,
+        "p25": 68.22,
+        "p75": 93.38,
+        "iqr": 25.15
+      },
+      "vegetation_pct": {
+        "median": 17.2,
+        "mean": 20.71,
+        "std": 18.46,
+        "min": 0.1,
+        "max": 97.5,
+        "p25": 6.12,
+        "p75": 29.98,
+        "iqr": 23.85
+      },
+      "water_pct": {
+        "median": 0.0,
+        "mean": 0.43,
+        "std": 1.85,
+        "min": 0.0,
+        "max": 13.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "iqr": 0.0
+      },
+      "drain_distance_m": {
+        "median": 538.3,
+        "mean": 708.47,
+        "std": 617.34,
+        "min": 25.9,
+        "max": 5705.3,
+        "p25": 326.83,
+        "p75": 1004.22,
+        "iqr": 677.4
+      },
+      "drain_density": {
+        "median": 3.62,
+        "mean": 9.62,
+        "std": 12.03,
+        "min": 0.0,
+        "max": 36.59,
+        "p25": 1.31,
+        "p75": 19.12,
+        "iqr": 17.81
+      }
+    },
+    "city_distribution": {
+      "Chennai": 446
+    }
+  },
+  "3": {
+    "cluster_id": 3,
+    "title": "Coastal Extreme Deluge & Hydraulic Bottleneck Regime",
+    "description": "Flat lowlands (10m MSL, ~1.5\u00b0 slope) subjected to extreme multi-day monsoon rainfall (24h rainfall >130mm to 255mm) with long distances to main storm drains (>500m). Severe conveyance deficit during storm surges.",
+    "primary_focus": "High-capacity trunk drainage augmentation, regional flood detention basins, emergency outfall pump stations, and 2D hydrodynamic modeling.",
+    "record_count": 1897,
+    "record_percentage": 29.47,
+    "distance_distribution": {
+      "mean_distance_to_centroid": 1.509,
+      "median_distance_to_centroid": 1.262,
+      "max_distance_to_centroid": 7.217,
+      "p95_distance_to_centroid": 3.418,
+      "p99_distance_to_centroid": 4.944
+    },
+    "representative_record": {
+      "event_id": "EVT_Bengaluru_2022-09-05_0342",
+      "location_id": "BLR342",
+      "city": "Bengaluru",
+      "ward_name": "Sector_3",
+      "event_date": "2022-09-05",
+      "elevation_m": 886.0,
+      "relative_elevation_m": -11.3,
+      "rainfall_24h_mm": 2.5,
+      "built_up_pct": 83.1,
+      "vegetation_pct": 15.7,
+      "twi": 10.77,
+      "drain_distance_m": 333.7,
+      "distance_to_centroid": 0.404
+    },
+    "feature_statistics": {
+      "rainfall_1h": {
+        "median": 0.1,
+        "mean": 0.52,
+        "std": 0.64,
+        "min": 0.0,
+        "max": 1.6,
+        "p25": 0.0,
+        "p75": 0.9,
+        "iqr": 0.9
+      },
+      "rainfall_6h": {
+        "median": 0.1,
+        "mean": 1.66,
+        "std": 2.33,
+        "min": 0.0,
+        "max": 6.0,
+        "p25": 0.0,
+        "p75": 2.2,
+        "iqr": 2.2
+      },
+      "rainfall_24h": {
+        "median": 0.1,
+        "mean": 1.95,
+        "std": 2.79,
+        "min": 0.0,
+        "max": 7.2,
+        "p25": 0.0,
+        "p75": 2.5,
+        "iqr": 2.5
+      },
+      "rainfall_48h": {
+        "median": 0.5,
+        "mean": 7.74,
+        "std": 9.31,
+        "min": 0.0,
+        "max": 20.6,
+        "p25": 0.1,
+        "p75": 17.6,
+        "iqr": 17.5
+      },
+      "rainfall_72h": {
+        "median": 1.6,
+        "mean": 25.5,
+        "std": 41.26,
+        "min": 0.0,
+        "max": 106.9,
+        "p25": 0.2,
+        "p75": 19.2,
+        "iqr": 19.0
+      },
+      "elevation": {
+        "median": 888.0,
+        "mean": 880.97,
+        "std": 20.45,
+        "min": 799.0,
+        "max": 899.0,
+        "p25": 880.0,
+        "p75": 894.0,
+        "iqr": 14.0
+      },
+      "relative_elevation": {
+        "median": -9.3,
+        "mean": -16.33,
+        "std": 20.45,
+        "min": -98.3,
+        "max": 1.7,
+        "p25": -17.3,
+        "p75": -3.3,
+        "iqr": 14.0
+      },
+      "elevation_percentile": {
+        "median": 23.6,
+        "mean": 23.88,
+        "std": 13.77,
+        "min": 0.1,
+        "max": 47.7,
+        "p25": 12.2,
+        "p75": 36.6,
+        "iqr": 24.4
+      },
+      "slope": {
+        "median": 1.8,
+        "mean": 1.8,
+        "std": 0.0,
+        "min": 1.8,
+        "max": 1.8,
+        "p25": 1.8,
+        "p75": 1.8,
+        "iqr": 0.0
+      },
+      "twi": {
+        "median": 10.77,
+        "mean": 10.77,
+        "std": 0.0,
+        "min": 10.77,
+        "max": 10.77,
+        "p25": 10.77,
+        "p75": 10.77,
+        "iqr": 0.0
+      },
+      "built_up_pct": {
+        "median": 89.3,
+        "mean": 84.42,
+        "std": 14.92,
+        "min": 11.9,
+        "max": 100.0,
+        "p25": 78.2,
+        "p75": 95.1,
+        "iqr": 16.9
+      },
+      "vegetation_pct": {
+        "median": 10.4,
+        "mean": 14.97,
+        "std": 14.53,
+        "min": 0.0,
+        "max": 88.1,
+        "p25": 4.6,
+        "p75": 21.1,
+        "iqr": 16.5
+      },
+      "water_pct": {
+        "median": 0.0,
+        "mean": 0.22,
+        "std": 1.66,
+        "min": 0.0,
+        "max": 20.9,
+        "p25": 0.0,
+        "p75": 0.0,
+        "iqr": 0.0
+      },
+      "drain_distance_m": {
+        "median": 215.0,
+        "mean": 271.95,
+        "std": 211.53,
+        "min": 4.1,
+        "max": 1292.7,
+        "p25": 117.8,
+        "p75": 376.8,
+        "iqr": 259.0
+      },
+      "drain_density": {
+        "median": 2.4,
+        "mean": 2.41,
+        "std": 0.99,
+        "min": 0.0,
+        "max": 5.22,
+        "p25": 1.69,
+        "p75": 3.07,
+        "iqr": 1.38
+      }
+    },
+    "city_distribution": {
+      "Bengaluru": 1897
+    }
+  },
+  "4": {
+    "cluster_id": 4,
+    "title": "Vegetated Riparian Catchment & Natural Infiltration Zone",
+    "description": "Lowland riparian floodplains and semi-rural catchments with very high natural vegetation cover (>75-85%) and low imperviousness (<15%). Soils provide substantial natural percolation.",
+    "primary_focus": "Wetland and riverbank buffer preservation, continuous sponge-park conservation, and sediment-trapping bio-retention swales.",
+    "record_count": 1072,
+    "record_percentage": 16.65,
+    "distance_distribution": {
+      "mean_distance_to_centroid": 2.503,
+      "median_distance_to_centroid": 2.129,
+      "max_distance_to_centroid": 12.492,
+      "p95_distance_to_centroid": 4.929,
+      "p99_distance_to_centroid": 8.118
+    },
+    "representative_record": {
+      "event_id": "EVT_Kottayam_2021-10-16_1109",
+      "location_id": "KTM161",
+      "city": "Kottayam",
+      "ward_name": "Shappumpady",
+      "event_date": "2021-10-16",
+      "elevation_m": 10.0,
+      "relative_elevation_m": 0.0,
+      "rainfall_24h_mm": 50.9,
+      "built_up_pct": 14.7,
+      "vegetation_pct": 83.3,
+      "twi": 9.0,
+      "drain_distance_m": 218.0,
+      "distance_to_centroid": 0.773
+    },
+    "feature_statistics": {
+      "rainfall_1h": {
+        "median": 4.7,
+        "mean": 4.58,
+        "std": 3.67,
+        "min": 0.0,
+        "max": 15.2,
+        "p25": 1.4,
+        "p75": 6.8,
+        "iqr": 5.4
+      },
+      "rainfall_6h": {
+        "median": 17.0,
+        "mean": 13.63,
+        "std": 10.62,
+        "min": 0.0,
+        "max": 44.7,
+        "p25": 3.2,
+        "p75": 20.6,
+        "iqr": 17.4
+      },
+      "rainfall_24h": {
+        "median": 40.3,
+        "mean": 35.09,
+        "std": 27.72,
+        "min": 0.0,
+        "max": 114.5,
+        "p25": 10.4,
+        "p75": 59.9,
+        "iqr": 49.5
+      },
+      "rainfall_48h": {
+        "median": 69.6,
+        "mean": 81.08,
+        "std": 72.02,
+        "min": 0.0,
+        "max": 201.7,
+        "p25": 18.1,
+        "p75": 164.3,
+        "iqr": 146.2
+      },
+      "rainfall_72h": {
+        "median": 73.4,
+        "mean": 113.37,
+        "std": 102.09,
+        "min": 0.0,
+        "max": 287.7,
+        "p25": 31.2,
+        "p75": 212.9,
+        "iqr": 181.7
+      },
+      "elevation": {
+        "median": 10.0,
+        "mean": 13.6,
+        "std": 54.21,
+        "min": 10.0,
+        "max": 899.0,
+        "p25": 10.0,
+        "p75": 10.0,
+        "iqr": 0.0
+      },
+      "relative_elevation": {
+        "median": 0.0,
+        "mean": -0.09,
+        "std": 4.73,
+        "min": -10.3,
+        "max": 86.4,
+        "p25": 0.0,
+        "p75": 0.0,
+        "iqr": 0.0
+      },
+      "elevation_percentile": {
+        "median": 50.3,
+        "mean": 50.06,
+        "std": 3.21,
+        "min": 21.9,
+        "max": 100.0,
+        "p25": 50.3,
+        "p75": 50.5,
+        "iqr": 0.2
+      },
+      "slope": {
+        "median": 1.5,
+        "mean": 1.5,
+        "std": 0.05,
+        "min": 0.8,
+        "max": 1.8,
+        "p25": 1.5,
+        "p75": 1.5,
+        "iqr": 0.0
+      },
+      "twi": {
+        "median": 9.0,
+        "mean": 9.02,
+        "std": 0.23,
+        "min": 9.0,
+        "max": 11.58,
+        "p25": 9.0,
+        "p75": 9.0,
+        "iqr": 0.0
+      },
+      "built_up_pct": {
+        "median": 13.1,
+        "mean": 16.97,
+        "std": 14.45,
+        "min": 0.0,
+        "max": 60.1,
+        "p25": 4.6,
+        "p75": 27.5,
+        "iqr": 22.9
+      },
+      "vegetation_pct": {
+        "median": 84.75,
+        "mean": 80.56,
+        "std": 14.7,
+        "min": 30.3,
+        "max": 99.9,
+        "p25": 70.1,
+        "p75": 92.8,
+        "iqr": 22.7
+      },
+      "water_pct": {
+        "median": 0.0,
+        "mean": 2.33,
+        "std": 5.62,
+        "min": 0.0,
+        "max": 39.2,
+        "p25": 0.0,
+        "p75": 0.7,
+        "iqr": 0.7
+      },
+      "drain_distance_m": {
+        "median": 350.0,
+        "mean": 310.14,
+        "std": 234.85,
+        "min": 1.4,
+        "max": 1594.7,
+        "p25": 145.85,
+        "p75": 350.0,
+        "iqr": 204.15
+      },
+      "drain_density": {
+        "median": 1.87,
+        "mean": 3.37,
+        "std": 5.74,
+        "min": 0.0,
+        "max": 27.28,
+        "p25": 0.0,
+        "p75": 3.68,
+        "iqr": 3.68
+      }
+    },
+    "city_distribution": {
+      "Kottayam": 621,
+      "Aluva": 290,
+      "Udupi": 84,
+      "Thanjavur": 38,
+      "Chennai": 32,
+      "Bengaluru": 4,
+      "Mangaluru": 3
+    }
+  }
+}

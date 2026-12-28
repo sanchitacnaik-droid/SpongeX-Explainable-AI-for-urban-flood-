@@ -1,8 +1,14 @@
 import os
 import sys
+from pathlib import Path
 import joblib
 import pandas as pd
 import numpy as np
+
+PROJECT_ROOT = Path(__file__).resolve().parent
+
+def project_path(*parts):
+    return str(PROJECT_ROOT.joinpath(*parts))
 
 class CalibratedModelWrapper:
     def __init__(self, base_model, calibrator, temperature=2.5):
@@ -75,8 +81,8 @@ def load_artifacts():
     PROBLEM 14 FIX: Loads saved model_package dictionary containing model and MODEL_FEATURES.
     Raises FileNotFoundError if model package does not exist. Zero fake 50% fallbacks.
     """
-    model_path = os.path.join("models", "xgboost_risk_model.joblib")
-    explainer_path = os.path.join("models", "explainer.joblib")
+    model_path = project_path("models", "xgboost_risk_model.joblib")
+    explainer_path = project_path("models", "explainer.joblib")
 
     if not os.path.exists(model_path):
         raise FileNotFoundError(f"Model package file not found at {model_path}. Please run train_model.py first.")

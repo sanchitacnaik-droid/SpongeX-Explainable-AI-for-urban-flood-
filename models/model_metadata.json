@@ -1,44 +1,290 @@
 {
-  "best_model_name": "Random Forest",
-  "validation_strategy": "Spatial GroupKFold (Unseen City Generalization)",
+  "training_date": "2026-11-22 10:24:29",
+  "number_of_samples": 6438,
   "features": [
+    "rainfall_1h",
+    "rainfall_6h",
+    "rainfall_24h",
+    "rainfall_48h",
+    "rainfall_72h",
     "elevation",
+    "relative_elevation",
+    "elevation_percentile",
     "slope",
     "twi",
-    "precip_rate",
-    "cum_rain_24h",
-    "isr",
-    "builtup_pct",
+    "built_up_pct",
     "vegetation_pct",
-    "drain_proximity_m"
+    "water_pct",
+    "drain_distance_m",
+    "drain_density"
   ],
-  "results": {
-    "Random Forest": {
-      "accuracy": 55.33,
-      "precision": 57.33,
-      "recall": 76.67,
-      "f1_score": 62.43,
-      "roc_auc": 55.56,
-      "inference_speed_ms": 2.208,
-      "validation_method": "Spatial GroupKFold CV (Grouped by City)"
+  "feature_constraints": {
+    "rainfall_1h": {
+      "direction": 1,
+      "scientific_justification": "Short-term cloudburst intensity drives infiltration excess (Hortonian overland flow)."
     },
-    "XGBoost": {
-      "accuracy": 44.67,
-      "precision": 32.0,
-      "recall": 40.0,
-      "f1_score": 34.43,
-      "roc_auc": 45.56,
-      "inference_speed_ms": 0.526,
-      "validation_method": "Spatial GroupKFold CV (Grouped by City)"
+    "rainfall_6h": {
+      "direction": 1,
+      "scientific_justification": "Medium-term storm accumulation saturates urban micro-catchments and culverts."
     },
-    "Logistic Regression": {
-      "accuracy": 57.33,
-      "precision": 55.33,
-      "recall": 70.0,
-      "f1_score": 57.67,
-      "roc_auc": 38.61,
-      "inference_speed_ms": 0.063,
-      "validation_method": "Spatial GroupKFold CV (Grouped by City)"
+    "rainfall_24h": {
+      "direction": 1,
+      "scientific_justification": "Daily storm volume exceeds primary stormwater drainage conveyance capacity."
+    },
+    "rainfall_48h": {
+      "direction": 1,
+      "scientific_justification": "Multi-day accumulation raises antecedent soil moisture and regional groundwater levels."
+    },
+    "rainfall_72h": {
+      "direction": 1,
+      "scientific_justification": "Prolonged rainfall drives sustained riverine and backwater inundation."
+    },
+    "elevation": {
+      "direction": 0,
+      "scientific_justification": "UNCONSTRAINED: Absolute elevation AMSL varies across regions (Bengaluru plateau ~920m vs Chennai coastal ~10m). A universal negative constraint would falsely treat all upland cities as immune."
+    },
+    "relative_elevation": {
+      "direction": -1,
+      "scientific_justification": "Local topographic depression: low points relative to the surrounding city collect surface runoff."
+    },
+    "elevation_percentile": {
+      "direction": -1,
+      "scientific_justification": "Normalized intra-city topographic rank: bottom percentiles represent low-lying retention basins."
+    },
+    "slope": {
+      "direction": 0,
+      "scientific_justification": "UNCONSTRAINED: Flat ground causes ponding, but steep valleys channel flash runoff and deposit run-on at slope bases."
+    },
+    "twi": {
+      "direction": 1,
+      "scientific_justification": "Topographic Wetness Index ln(a/tan beta): higher specific catchment and flatter slope dictate higher runoff accumulation tendency."
+    },
+    "built_up_pct": {
+      "direction": 1,
+      "scientific_justification": "Urban impervious surfaces (asphalt/concrete) impede infiltration and increase runoff coefficient."
+    },
+    "vegetation_pct": {
+      "direction": -1,
+      "scientific_justification": "Vegetated cover provides canopy interception, root percolation, and soil absorption, attenuating surface runoff."
+    },
+    "water_pct": {
+      "direction": 0,
+      "scientific_justification": "UNCONSTRAINED: Permanent water bodies and wetlands exhibit non-monotonic boundary and storage dynamics."
+    },
+    "drain_distance_m": {
+      "direction": 0,
+      "scientific_justification": "UNCONSTRAINED: Overloaded storm drains overflow during peak events, causing severe flooding in immediate proximity, creating a non-monotonic relationship."
+    },
+    "drain_density": {
+      "direction": 0,
+      "scientific_justification": "UNCONSTRAINED: Drains are preferentially built in flood-prone areas (endogeneity bias); drain presence does not guarantee conveyance capacity."
     }
+  },
+  "scientific_caveat": "Monotonic constraints enforce directional consistency for specific physical drivers (e.g. cumulative rainfall, urban imperviousness), but do not constitute proof of hydraulic or hydrodynamic equilibrium or strict compliance with civil-engineering hydrodynamic laws.",
+  "operational_status": "RESEARCH_AND_DECISION_SUPPORT_ONLY",
+  "operational_disclaimer": "Model outputs are estimated flood risk probabilities based on historical meteorology and terrain data. The model has NOT been certified for operational flood forecasting or life-safety warning.",
+  "calibration": {
+    "method": "Out-of-Fold Platt Scaling (StratifiedKFold Logistic Regression)",
+    "holdout_test_evaluation": {
+      "brier_score_raw": 0.0156,
+      "brier_score_calibrated": 0.0157,
+      "ece_raw": 0.0115,
+      "ece_calibrated": 0.0143,
+      "pr_auc": 98.55,
+      "reliability_diagram": [
+        {
+          "bin": 1,
+          "predicted_mean": 0.0033,
+          "observed_rate": 0.0006
+        },
+        {
+          "bin": 2,
+          "predicted_mean": 0.0033,
+          "observed_rate": 0.0
+        },
+        {
+          "bin": 3,
+          "predicted_mean": 0.0034,
+          "observed_rate": 0.0012
+        },
+        {
+          "bin": 4,
+          "predicted_mean": 0.6508,
+          "observed_rate": 0.7794
+        }
+      ]
+    }
+  },
+  "cities": [
+    "Aluva",
+    "Bengaluru",
+    "Chennai",
+    "Kottayam",
+    "Mangaluru",
+    "Thanjavur",
+    "Udupi"
+  ],
+  "class_distribution": {
+    "0": 5613,
+    "1": 825
+  },
+  "spatial_validation": {
+    "method": "GroupKFold (held-out cities)",
+    "total_folds": 5,
+    "valid_auc_folds": 4,
+    "mean_accuracy": 79.33,
+    "mean_f1": 53.95,
+    "mean_roc_auc": 84.81,
+    "mean_pr_auc": 66.69,
+    "mean_brier_score": 0.1875,
+    "fold_diagnostics": [
+      {
+        "fold": 1,
+        "held_out_cities": [
+          "Bengaluru"
+        ],
+        "validation_samples": 3990,
+        "validation_counts": {
+          "0": 3988,
+          "1": 2
+        },
+        "accuracy": 99.95,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 60.9,
+        "pr_auc": 0.13,
+        "brier_score": 0.01,
+        "status": "VALID_BOTH_CLASSES",
+        "note": "Both classes present in validation fold."
+      },
+      {
+        "fold": 2,
+        "held_out_cities": [
+          "Chennai"
+        ],
+        "validation_samples": 892,
+        "validation_counts": {
+          "0": 446,
+          "1": 446
+        },
+        "accuracy": 100.0,
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "roc_auc": 100.0,
+        "pr_auc": 100.0,
+        "brier_score": 0.0001,
+        "status": "VALID_BOTH_CLASSES",
+        "note": "Both classes present in validation fold."
+      },
+      {
+        "fold": 3,
+        "held_out_cities": [
+          "Kottayam"
+        ],
+        "validation_samples": 676,
+        "validation_counts": {
+          "0": 507,
+          "1": 169
+        },
+        "accuracy": 100.0,
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "roc_auc": 100.0,
+        "pr_auc": 100.0,
+        "brier_score": 0.0188,
+        "status": "VALID_BOTH_CLASSES",
+        "note": "Both classes present in validation fold."
+      },
+      {
+        "fold": 4,
+        "held_out_cities": [
+          "Aluva"
+        ],
+        "validation_samples": 392,
+        "validation_counts": {
+          "0": 392
+        },
+        "accuracy": 25.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "brier_score": 0.6417,
+        "status": "SINGLE_CLASS_VALIDATION (class 0 only)",
+        "note": "Validation fold contains only class 0; ROC-AUC and PR-AUC are undefined."
+      },
+      {
+        "fold": 5,
+        "held_out_cities": [
+          "Mangaluru",
+          "Thanjavur",
+          "Udupi"
+        ],
+        "validation_samples": 488,
+        "validation_counts": {
+          "0": 280,
+          "1": 208
+        },
+        "accuracy": 71.72,
+        "precision": 64.11,
+        "recall": 76.44,
+        "f1": 69.74,
+        "roc_auc": 78.34,
+        "pr_auc": 66.65,
+        "brier_score": 0.2668,
+        "status": "VALID_BOTH_CLASSES",
+        "note": "Both classes present in validation fold."
+      }
+    ]
+  },
+  "temporal_validation": {
+    "is_available": true,
+    "cutoff_date": "2022-01-01",
+    "train_samples": 3213,
+    "test_samples": 3225,
+    "train_class_counts": {
+      "0": 2715,
+      "1": 498
+    },
+    "test_class_counts": {
+      "0": 2898,
+      "1": 327
+    },
+    "temporal_accuracy": 98.42,
+    "temporal_precision": 100.0,
+    "temporal_recall": 84.4,
+    "temporal_f1": 91.54,
+    "temporal_roc_auc": 99.62,
+    "temporal_pr_auc": 98.55,
+    "brier_score_raw": 0.0156,
+    "brier_score_calibrated": 0.0157,
+    "ece_raw": 0.0115,
+    "ece_calibrated": 0.0143,
+    "reliability_diagram": [
+      {
+        "bin": 1,
+        "predicted_mean": 0.0033,
+        "observed_rate": 0.0006
+      },
+      {
+        "bin": 2,
+        "predicted_mean": 0.0033,
+        "observed_rate": 0.0
+      },
+      {
+        "bin": 3,
+        "predicted_mean": 0.0034,
+        "observed_rate": 0.0012
+      },
+      {
+        "bin": 4,
+        "predicted_mean": 0.6508,
+        "observed_rate": 0.7794
+      }
+    ]
   }
 }

@@ -765,7 +765,12 @@ else:
     r_cols = st.columns(min(3, len(ai_recs))) if ai_recs else [st]
     for idx, rec in enumerate(ai_recs):
         with r_cols[idx % len(r_cols)]:
-            st.info(f"**{idx+1}. {rec['title']}**\n\n**Category:** `{rec['category']}` | **Priority:** `{rec['priority']}`\n\n{rec['description']}\n\n🎯 *{rec['impact']}*")
+            title = rec.get("title", "Recommendation")
+            category = rec.get("category", "General")
+            priority = rec.get("priority", "Medium")
+            description = rec.get("description", rec.get("explanation", "No description available."))
+            impact = rec.get("impact", rec.get("action", "No impact summary available."))
+            st.info(f"**{idx+1}. {title}**\n\n**Category:** `{category}` | **Priority:** `{priority}`\n\n{description}\n\n🎯 *{impact}*")
 
     # --------------------------------------------------------------------------
     # SECTION 5 & 6: SPONGE SIMULATOR & BEFORE VS AFTER WHAT-IF ANALYSIS
