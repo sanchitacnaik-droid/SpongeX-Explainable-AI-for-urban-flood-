@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 data/cartodem_bengaluru.tif
 data/raw/*.zip
+sponge_real/data/raw/*.zip
 .venv/
 .venv*/
 __pycache__/
